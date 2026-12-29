@@ -38,11 +38,14 @@ export function prepareCatalog(allStories, allCharacters, tags, sources, interac
   const stories = allStories.filter(story => story.status === "completed");
   const storyById = new Map(stories.map(story => [story.id, story]));
   const characters = allCharacters.filter(character => storyById.has(character.storyId));
+  const sceneLinks = interactions.scenes.flatMap(scene =>
+    [scene.characterId, ...(scene.alsoCharacterIds ?? [])].map(characterId => ({ ...scene, characterId }))
+  );
   return {
     stories, storyById, tags, sources,
     characterById: new Map(characters.map(character => [character.id, character])),
     byStory: groupBy(characters, "storyId"),
-    byCharacter: groupBy(interactions.scenes, "characterId"),
+    byCharacter: groupBy(sceneLinks, "characterId"),
     coverage: interactions.coverage
   };
 }

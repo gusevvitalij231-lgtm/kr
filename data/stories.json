@@ -1,5 +1,131 @@
 [
   {
+    "id": "astreas-broken-heart",
+    "title": "Разбитое сердце Астреи",
+    "aliases": [
+      "РСА",
+      "Astrea’s Broken Heart"
+    ],
+    "genre": "Мистический детектив",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "arcanum",
+    "cover": "https://club-romance.ru/wp-content/uploads/2024/03/razbitoe-serdce-astrei-klub-romantiki.webp",
+    "description": "Психолог Одри присоединяется к детективному агентству «Астрея». Загадочные дела возвращают её к собственному прошлому, а новые коллеги скрывают, что знают о происходящем гораздо больше.",
+    "sources": [
+      "astreas-broken-heart-guide"
+    ],
+    "coverSource": "astreas-broken-heart-guide"
+  },
+  {
+    "id": "heavens-secret-2",
+    "title": "Секрет Небес 2",
+    "aliases": [
+      "СН2",
+      "Heaven’s Secret 2"
+    ],
+    "genre": "Мистическое фэнтези",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "heavens",
+    "cover": "https://club-romance.ru/wp-content/uploads/2022/12/sekret-nebes-2-gajdy-i-prohozhdenie-klub-romantiki.webp",
+    "description": "С приходом Чумы привычный порядок Небес рушится. Вики пытается вернуть себе свободу и найти союзников, пока мир готовится к приходу остальных Всадников.",
+    "sources": [
+      "heavens-secret-2-guide"
+    ],
+    "coverSource": "heavens-secret-2-guide"
+  },
+  {
+    "id": "heavens-secret-requiem",
+    "title": "Секрет Небес — Реквием",
+    "aliases": [
+      "СНР",
+      "Heaven’s Secret: Requiem"
+    ],
+    "genre": "Постапокалипсис",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "willow",
+    "cover": "https://club-romance.ru/wp-content/uploads/2024/03/sekret-nebes-rekviem-klub-romantiki.webp",
+    "description": "После катастрофы криптограф Лэйн присоединяется к отряду в заснеженном Роткове. Ей предстоит расшифровать таинственную книгу и разобраться, какие события она забыла.",
+    "sources": [
+      "heavens-secret-requiem-guide"
+    ],
+    "coverSource": "heavens-secret-requiem-guide"
+  },
+  {
+    "id": "dracula",
+    "title": "Дракула: История Любви",
+    "aliases": [
+      "ДИЛ",
+      "Dracula: A Love Story"
+    ],
+    "genre": "Готический роман",
+    "seasons": 4,
+    "status": "completed",
+    "theme": "arcanum",
+    "cover": "https://club-romance.ru/wp-content/uploads/2021/07/drakula-istorija-ljubvi.jpg",
+    "description": "Реставратор Лайя работает со старинными портретами и видит жизнь Лале при османском дворе. В прошлом и настоящем ей встречаются люди, чьи судьбы уже были связаны.",
+    "sources": [
+      "dracula-guide"
+    ],
+    "coverSource": "dracula-guide"
+  },
+  {
+    "id": "theodora",
+    "title": "Теодора",
+    "aliases": [
+      "ТЕОД",
+      "Theodora"
+    ],
+    "genre": "Историческая драма",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "willow",
+    "cover": "https://club-romance.ru/wp-content/uploads/2021/12/teodora.jpg",
+    "description": "Интервью возвращает журналистку Теодору к событиям, изменившим её жизнь. В её воспоминаниях Бельгия времён Первой мировой сменяется Италией шестидесятых и современностью.",
+    "sources": [
+      "theodora-guide"
+    ],
+    "coverSource": "theodora-guide"
+  },
+  {
+    "id": "chasing-you",
+    "title": "Я охочусь на тебя",
+    "aliases": [
+      "ЯОНТ",
+      "Chasing You"
+    ],
+    "genre": "Детектив",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "arcanum",
+    "cover": "https://club-romance.ru/wp-content/uploads/2021/07/ja-ohochus-na-tebja.jpg",
+    "description": "После смерти тёти Агата пытается выяснить, кто стоял за случившимся. Завещание, семейные тайны и новые союзники постоянно меняют ход расследования.",
+    "sources": [
+      "chasing-you-guide"
+    ],
+    "coverSource": "chasing-you-guide"
+  },
+  {
+    "id": "chasing-you-2",
+    "title": "Я охочусь на тебя 2",
+    "aliases": [
+      "ЯОНТ2",
+      "Chasing You 2"
+    ],
+    "genre": "Исторический детектив",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "willow",
+    "cover": "https://club-romance.ru/wp-content/uploads/2023/05/ja-ohochus-na-tebja-klub-romantiki.webp",
+    "description": "В викторианской Англии Агата сталкивается с серией загадочных преступлений. Расследование знакомит её с людьми из самых разных кругов, от аристократов до подпольного мира.",
+    "sources": [
+      "chasing-you-2-guide"
+    ],
+    "coverSource": "chasing-you-2-guide"
+  },
+  {
     "id": "heavens-secret",
     "title": "Секрет Небес",
     "aliases": [

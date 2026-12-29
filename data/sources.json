@@ -1,4 +1,529 @@
 {
+  "hunt2-christopher-official": {
+    "label": "Кристофер Кадоган — публикация «Клуба Романтики»",
+    "url": "https://t.me/official_romanceclub/4217",
+    "type": "official"
+  },
+  "heavens-2-malbonte-portrait": {
+    "label": "Мальбонте — портрет в гайде по «Секрету Небес 2»",
+    "url": "https://club-romance.ru/sekret-nebes-2/malbonte/",
+    "type": "fan"
+  },
+  "requiem-abel-portrait": {
+    "label": "Авель — фото в фанатской энциклопедии",
+    "url": "https://fanfics.me/character147215",
+    "type": "fan"
+  },
+  "hunt2-twins-guide": {
+    "label": "Я охочусь на тебя 2 — прохождение и линия Кадоганов",
+    "url": "https://www.playground.ru/romance_club/guide/prohozhdenie_klub_romantiki_ya_ohochus_na_tebya_2-1630796",
+    "type": "fan"
+  },
+  "hunt-first-3": {
+    "type": "fan",
+    "label": "Я охочусь на тебя · 1 сезон, 3 серия",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya/season-1/episode-3/"
+  },
+  "hunt-eva-3-6": {
+    "type": "fan",
+    "label": "Я охочусь на тебя · поцелуй с Евой в 3×06",
+    "url": "https://www.youtube.com/watch?v=di1ttiXj0fU"
+  },
+  "heavens-roster": {
+    "type": "fan",
+    "label": "Секрет Небес — портреты и ветки",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes/vetki"
+  },
+  "willow-roster": {
+    "type": "fan",
+    "label": "Легенда Ивы — портреты и ветки",
+    "url": "https://novelschoice.com/ru/klub-romantiki/legenda-ivy/vetki"
+  },
+  "hunt9": {
+    "label": "Я охочусь на тебя · 3 сезон, 9 серия",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya/season-3/episode-9/",
+    "type": "fan"
+  },
+  "hunt-eva": {
+    "label": "Я охочусь на тебя — ветка Евы",
+    "url": "https://showgamer.com/kak-postroit-otnosheniya-s-evoj-klub-romantiki-ya-ohochus-na-tebya",
+    "type": "fan"
+  },
+  "hunt4": {
+    "label": "Я охочусь на тебя — прохождение 1–3 сезонов",
+    "url": "https://www.playground.ru/romance_club/guide/prohozhdenie_klub_romantiki_ya_ohochus_na_tebya-1625644",
+    "type": "fan"
+  },
+  "hunt2-rachel-2-10": {
+    "label": "Я охочусь на тебя 2 · 2 сезон, 10 серия",
+    "url": "https://showgamer.com/klub-romantiki-ohochus-na-tebya-2-sezon-2/10",
+    "type": "fan"
+  },
+  "hunt2-3-10": {
+    "label": "Я охочусь на тебя 2 · 3 сезон, 10 серия",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya-2/season-3/episode-10/",
+    "type": "fan"
+  },
+  "hunt2-3-1": {
+    "label": "Я охочусь на тебя 2 · 3 сезон, 1 серия",
+    "url": "https://showgamer.com/ru/klub-romantiki-ohochus-na-tebya-2-sezon-3",
+    "type": "fan"
+  },
+  "hunt2-sam-guide": {
+    "label": "Я охочусь на тебя 2 — ветка Сэмюэля",
+    "url": "https://showgamer.com/klub-romantiki-ohochus-na-tebya-samuel",
+    "type": "fan"
+  },
+  "hunt2-ellia-3-8": {
+    "label": "Я охочусь на тебя 2 · 3 сезон, 8 серия",
+    "url": "https://showgamer.com/ru/klub-romantiki-ohochus-na-tebya-2-sezon-3/8",
+    "type": "fan"
+  },
+  "hs2-astaroth-3-5": {
+    "label": "Секрет Небес 2 · 3 сезон, 5 серия",
+    "url": "https://showgamer.com/ru/prohozhdenie-klub-romantiki-sekret-nebes-2-gajd-3-sezon/5",
+    "type": "fan"
+  },
+  "hsr-cain-2-3": {
+    "label": "Секрет Небес — Реквием · 2 сезон, 3 серия",
+    "url": "https://romanceclub.wiki/heavens-secret-requiem/2-season/3-episode/",
+    "type": "fan"
+  },
+  "hsr-abel-3-7": {
+    "label": "Секрет Небес — Реквием · 3 сезон, 7 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/sezon-3/seriya-7",
+    "type": "fan"
+  },
+  "theo-julian-route": {
+    "label": "Теодора — Джулиан во втором сезоне",
+    "url": "https://romance-club.ru/istorii/teodora/dzhulian-romantik?showall=1",
+    "type": "fan"
+  },
+  "astrea-episode-1-1": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 1 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-1"
+  },
+  "astrea-episode-1-2": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 2 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-2"
+  },
+  "astrea-episode-1-3": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 3 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-3"
+  },
+  "astrea-episode-1-5": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 5 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-5"
+  },
+  "astrea-episode-1-7": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 7 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-7"
+  },
+  "astrea-episode-1-8": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 8 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-8"
+  },
+  "astrea-episode-1-10": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 10 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-10"
+  },
+  "astrea-episode-2-1": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 1 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-1"
+  },
+  "astrea-episode-2-2": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 2 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-2"
+  },
+  "astrea-episode-2-5": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 5 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-5"
+  },
+  "astrea-episode-2-7": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 7 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-7"
+  },
+  "astrea-episode-3-1": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 1 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-1"
+  },
+  "astrea-episode-3-4": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 4 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-4"
+  },
+  "astrea-episode-3-7": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 7 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-7"
+  },
+  "astrea-episode-3-8": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 8 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-8"
+  },
+  "astrea-episode-1-4": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 4 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-4"
+  },
+  "astrea-episode-1-6": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 6 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-6"
+  },
+  "astrea-episode-1-9": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 1 сезон, 9 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-1/seriya-9"
+  },
+  "astrea-episode-2-4": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 4 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-4"
+  },
+  "astrea-episode-2-6": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 6 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-6"
+  },
+  "astrea-episode-2-8": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 8 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-8"
+  },
+  "astrea-episode-2-9": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 9 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-9"
+  },
+  "astrea-episode-3-3": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 3 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-3"
+  },
+  "astrea-episode-3-9": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 9 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-9"
+  },
+  "astrea-episode-3-2": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 2 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-2"
+  },
+  "astrea-episode-3-6": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 6 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-6"
+  },
+  "astrea-episode-2-3": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 3 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-3"
+  },
+  "astrea-episode-2-10": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 2 сезон, 10 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-2/seriya-10"
+  },
+  "astrea-episode-3-5": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 5 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-5"
+  },
+  "astrea-episode-3-10": {
+    "type": "fan",
+    "label": "Разбитое сердце Астреи · 3 сезон, 10 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/sezon-3/seriya-10"
+  },
+  "astreas-broken-heart-guide": {
+    "label": "Разбитое сердце Астреи — прохождение",
+    "url": "https://club-romance.ru/razbitoe-serdce-astrei/",
+    "type": "fan"
+  },
+  "heavens-secret-2-guide": {
+    "label": "Секрет Небес 2 — прохождение",
+    "url": "https://club-romance.ru/sekret-nebes-2/",
+    "type": "fan"
+  },
+  "heavens-secret-requiem-guide": {
+    "label": "Секрет Небес — Реквием — прохождение",
+    "url": "https://club-romance.ru/sekret-nebes-rekviem/",
+    "type": "fan"
+  },
+  "dracula-guide": {
+    "label": "Дракула: История Любви — прохождение",
+    "url": "https://club-romance.ru/drakula/",
+    "type": "fan"
+  },
+  "theodora-guide": {
+    "label": "Теодора — прохождение",
+    "url": "https://club-romance.ru/teodora/",
+    "type": "fan"
+  },
+  "chasing-you-guide": {
+    "label": "Я охочусь на тебя — прохождение",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya/",
+    "type": "fan"
+  },
+  "chasing-you-2-guide": {
+    "label": "Я охочусь на тебя 2 — прохождение",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya-2/",
+    "type": "fan"
+  },
+  "astrea-roster": {
+    "label": "Разбитое сердце Астреи — все шесть веток",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/vetki",
+    "type": "fan"
+  },
+  "heavens-2-roster": {
+    "label": "Секрет Небес 2 — все ветки",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/vetki",
+    "type": "fan"
+  },
+  "requiem-roster": {
+    "label": "Секрет Небес — Реквием — все ветки",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/vetki",
+    "type": "fan"
+  },
+  "dracula-roster": {
+    "label": "Дракула: История Любви — романтические линии",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/vetki",
+    "type": "fan"
+  },
+  "theodora-roster": {
+    "label": "Теодора — романтические линии",
+    "url": "https://www.romance-club.ru/istorii/teodora",
+    "type": "fan"
+  },
+  "hunt-roster": {
+    "label": "Я охочусь на тебя — романтические линии",
+    "url": "https://romance-club.ru/istorii/ya-okhochus-na-tebya",
+    "type": "fan"
+  },
+  "hunt-2-roster": {
+    "label": "Я охочусь на тебя 2 — романтические линии",
+    "url": "https://romance-club.ru/istorii/ya-okhochus-na-tebya-2",
+    "type": "fan"
+  },
+  "theodora-end": {
+    "label": "Теодора · 3 сезон, 12 серия",
+    "url": "https://club-romance.ru/teodora/season-3/episode-12/",
+    "type": "fan"
+  },
+  "theodora-past": {
+    "label": "Теодора — прохождение трёх сезонов",
+    "url": "https://www.playground.ru/romance_club/guide/prohozhdenie_klub_romantiki_teodora-1635569",
+    "type": "fan"
+  },
+  "theodora-1": {
+    "label": "Теодора — первый сезон",
+    "url": "https://club-romance.ru/teodora/season-1/",
+    "type": "fan"
+  },
+  "requiem-abel": {
+    "label": "Секрет Небес — Реквием — прохождение и эпизод с Авелем",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem",
+    "type": "fan"
+  },
+  "requiem-boris-intro": {
+    "label": "Секрет Небес — Реквием — второй сезон",
+    "url": "https://romanceclub.wiki/heavens-secret-requiem/2-season/",
+    "type": "fan"
+  },
+  "astrea-author": {
+    "label": "Клуб Романтики — официальные публикации о «Разбитом сердце Астреи»",
+    "url": "https://t.me/s/official_romanceclub?before=4100",
+    "type": "official"
+  },
+  "astrea-author-fel": {
+    "label": "Елена К. — публикации автора «Разбитого сердца Астреи»",
+    "url": "https://t.me/s/elena_k_rc?before=225",
+    "type": "official"
+  },
+  "hunt2-ending": {
+    "label": "Я охочусь на тебя 2 · 3 сезон, 10 серия",
+    "url": "https://showgamer.com/ru/klub-romantiki-ohochus-na-tebya-2-sezon-3/10",
+    "type": "fan"
+  },
+  "hunt-ending": {
+    "label": "Я охочусь на тебя · 3 сезон, 11 серия",
+    "url": "https://club-romance.ru/ya-okhochus-na-tebya/season-3/episode-11/",
+    "type": "fan"
+  },
+  "astrea-david-route": {
+    "label": "Давид — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/david",
+    "type": "fan"
+  },
+  "astrea-david-bio": {
+    "label": "Давид — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/david/",
+    "type": "fan"
+  },
+  "astrea-cassiel-route": {
+    "label": "Кассиэль — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/cassiel",
+    "type": "fan"
+  },
+  "astrea-cassiel-bio": {
+    "label": "Кассиэль — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/cassiel/",
+    "type": "fan"
+  },
+  "astrea-mikael-route": {
+    "label": "Микаэль — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/mikael",
+    "type": "fan"
+  },
+  "astrea-mikael-bio": {
+    "label": "Микаэль — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/mikael/",
+    "type": "fan"
+  },
+  "astrea-raphael-route": {
+    "label": "Рафаил — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/raphael",
+    "type": "fan"
+  },
+  "astrea-raphael-bio": {
+    "label": "Рафаил — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/raphael/",
+    "type": "fan"
+  },
+  "astrea-felonia-route": {
+    "label": "Фелония — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/felonia",
+    "type": "fan"
+  },
+  "astrea-felonia-bio": {
+    "label": "Фелония — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/felonia/",
+    "type": "fan"
+  },
+  "astrea-malek-route": {
+    "label": "Малек Синнер — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/razbitoe-serdce-astrei/personazhi/malek",
+    "type": "fan"
+  },
+  "astrea-malek-bio": {
+    "label": "Малек Синнер — характеристики и ветка",
+    "url": "https://romanceclub.wiki/astreas-broken-heart/malek/",
+    "type": "fan"
+  },
+  "hs2-lucifer-route": {
+    "label": "Люцифер — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/lucifer",
+    "type": "fan"
+  },
+  "hs2-dino-route": {
+    "label": "Дино — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/dino",
+    "type": "fan"
+  },
+  "hs2-mimi-route": {
+    "label": "Мими — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/mimi",
+    "type": "fan"
+  },
+  "hs2-malbonte-route": {
+    "label": "Мальбонте — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/malbonte",
+    "type": "fan"
+  },
+  "hs2-war-route": {
+    "label": "Война — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/war",
+    "type": "fan"
+  },
+  "hs2-hunger-route": {
+    "label": "Голод — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/hunger",
+    "type": "fan"
+  },
+  "hs2-astaroth-route": {
+    "label": "Астарот — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-2/personazhi/astaroth",
+    "type": "fan"
+  },
+  "hsr-cain-route": {
+    "label": "Каин — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/cain",
+    "type": "fan"
+  },
+  "hsr-dmitry-route": {
+    "label": "Дмитрий — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/dmitry",
+    "type": "fan"
+  },
+  "hsr-greg-route": {
+    "label": "Грег — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/greg",
+    "type": "fan"
+  },
+  "hsr-anna-route": {
+    "label": "Анна — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/anna",
+    "type": "fan"
+  },
+  "hsr-yan-route": {
+    "label": "Ян — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/yan",
+    "type": "fan"
+  },
+  "hsr-boris-route": {
+    "label": "Борис — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes-rekviem/personazhi/boris",
+    "type": "fan"
+  },
+  "dracula-vlad-route": {
+    "label": "Влад Дракула — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/vlad_vlad_dracula",
+    "type": "fan"
+  },
+  "dracula-leo-route": {
+    "label": "Лео Нолан / Аслан — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/leo_nolan_aslan",
+    "type": "fan"
+  },
+  "dracula-sandra-route": {
+    "label": "Сандра / Александра — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/sandra_alexandra",
+    "type": "fan"
+  },
+  "dracula-noe-route": {
+    "label": "Ноэ Локид — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/noe_noe_lokid",
+    "type": "fan"
+  },
+  "dracula-mehmed-route": {
+    "label": "Мехмед — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/mehmed",
+    "type": "fan"
+  },
+  "dracula-hasan-route": {
+    "label": "Хасан / Эзель Сойдан — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/hasan_ezel_soydan",
+    "type": "fan"
+  },
+  "dracula-septentrion-route": {
+    "label": "Септентрион — гайд по ветке",
+    "url": "https://novelschoice.com/ru/klub-romantiki/drakula-istoriya-lyubvi/personazhi/septentrion",
+    "type": "fan"
+  },
   "heavens": {
     "label": "Секрет Небес — путеводитель",
     "url": "https://club-romance.ru/sekret-nebes/",

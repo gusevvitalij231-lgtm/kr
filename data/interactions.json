@@ -1,6 +1,3413 @@
 {
-  "coverage": {},
+  "coverage": {
+    "david": {
+      "status": "partial",
+      "sources": [
+        "astrea-david-bio",
+        "astrea-david-route"
+      ]
+    },
+    "cassiel": {
+      "status": "partial",
+      "sources": [
+        "astrea-cassiel-bio",
+        "astrea-cassiel-route"
+      ]
+    },
+    "mikael": {
+      "status": "partial",
+      "sources": [
+        "astrea-mikael-bio",
+        "astrea-mikael-route"
+      ]
+    },
+    "raphael": {
+      "status": "partial",
+      "sources": [
+        "astrea-raphael-bio",
+        "astrea-raphael-route"
+      ]
+    },
+    "felonia": {
+      "status": "partial",
+      "sources": [
+        "astrea-felonia-bio",
+        "astrea-felonia-route"
+      ]
+    },
+    "malek": {
+      "status": "partial",
+      "sources": [
+        "astrea-malek-bio",
+        "astrea-malek-route"
+      ]
+    }
+  },
   "scenes": [
+    {
+      "id": "hunt2-twins-2-6-main",
+      "characterId": "hunt2-edward",
+      "alsoCharacterIds": [
+        "hunt2-christopher"
+      ],
+      "season": 2,
+      "episode": 6,
+      "order": 1,
+      "title": "Уединиться с близнецами за кулисами",
+      "diamonds": 153,
+      "conditions": "Нужны близкие отношения с обоими близнецами.",
+      "consequences": "Открывается отдельная романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-twins-guide"
+      ]
+    },
+    {
+      "id": "hunt2-twins-2-6-continuation",
+      "characterId": "hunt2-edward",
+      "alsoCharacterIds": [
+        "hunt2-christopher"
+      ],
+      "season": 2,
+      "episode": 6,
+      "order": 2,
+      "title": "Продолжить встречу с близнецами",
+      "diamonds": 33,
+      "conditions": "Доступно внутри встречи при выборе продолжения.",
+      "consequences": "Открывается дополнительная сцена.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-twins-guide"
+      ]
+    },
+    {
+      "id": "hunt2-twins-3-10-finale",
+      "characterId": "hunt2-edward",
+      "alsoCharacterIds": [
+        "hunt2-christopher"
+      ],
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Поцелуи с Кадоганами в финале",
+      "diamonds": 77,
+      "conditions": "Нужны путь одиночки, хорошие отношения с близнецами, спасённая Элла и решение не выдавать Фигаро Виктории.",
+      "consequences": "Открывается финальная кат-сцена и достижение «Пламя на двоих».",
+      "status": "sourced",
+      "sources": [
+        "hunt2-twins-guide",
+        "hunt2-ending"
+      ]
+    },
+    {
+      "id": "hunt2-alexander-2-10-kiss",
+      "characterId": "hunt2-alexander",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Предложить Александру поцеловаться",
+      "diamonds": 50,
+      "conditions": "В 2×07 Агата оставила возможность сближаться с Александром.",
+      "consequences": "На ветке с Рэйчел этот выбор может привести к расставанию с ней.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-twins-guide"
+      ]
+    },
+    {
+      "id": "hunt2-eva-2-8-kiss",
+      "characterId": "hunt2-eva",
+      "season": 2,
+      "episode": 8,
+      "order": 1,
+      "title": "Поцеловать пальцы Евы",
+      "diamonds": 12,
+      "conditions": null,
+      "consequences": "Еве нравится этот жест.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-twins-guide"
+      ]
+    },
+    {
+      "id": "astrea-david-3-10-dream",
+      "characterId": "david",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Вспомнить во сне близость с Давидом",
+      "diamonds": 28,
+      "conditions": "Доступно по соответствующей ветке.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-david-bio"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-10-dream",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Вспомнить во сне близость с Кассиэлем",
+      "diamonds": 28,
+      "conditions": "Доступно по соответствующей ветке.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-cassiel-bio"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-10-dream",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Вспомнить во сне близость с Микаэлем",
+      "diamonds": 28,
+      "conditions": "Доступно по соответствующей ветке.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-mikael-bio"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-10-dream",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Вспомнить во сне близость с Рафаилом",
+      "diamonds": 28,
+      "conditions": "Доступно по соответствующей ветке.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-raphael-bio"
+      ]
+    },
+    {
+      "id": "astrea-david-2-3-talk",
+      "characterId": "david",
+      "season": 2,
+      "episode": 3,
+      "order": 1,
+      "title": "Расспросить Давида о характере отношений",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": "Открывает выбор между дружбой и романтическим сближением.",
+      "status": "sourced",
+      "sources": [
+        "astrea-david-bio"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-3-talk",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 3,
+      "order": 1,
+      "title": "Согласиться провести время с Фелонией",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": "Открывает возможность обнять её.",
+      "status": "sourced",
+      "sources": [
+        "astrea-felonia-bio"
+      ]
+    },
+    {
+      "id": "hunt-sam-1-3-1",
+      "characterId": "hunt-sam",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Поцеловать Сэма после доверительного разговора",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": "Улучшает отношения с Сэмом.",
+      "status": "sourced",
+      "sources": [
+        "hunt-first-3",
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hunt-sam-1-6-1",
+      "characterId": "hunt-sam",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Притянуть Сэма к себе",
+      "diamonds": 33,
+      "conditions": null,
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hunt-sam-3-9-1",
+      "characterId": "hunt-sam",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Поделиться с Сэмом воспоминанием о Валенсии",
+      "diamonds": 29,
+      "conditions": "Ветка Сэма.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt9"
+      ]
+    },
+    {
+      "id": "hunt-rachel-2-7-1",
+      "characterId": "hunt-rachel",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Ответить на флирт Рэйчел",
+      "diamonds": 34,
+      "conditions": null,
+      "consequences": "Улучшает отношения и открывает дополнительный выбор.",
+      "status": "sourced",
+      "sources": [
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hunt-alexander-1-6-1",
+      "characterId": "hunt-alexander",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Провести с Александром время на чердаке",
+      "diamonds": 33,
+      "conditions": null,
+      "consequences": "Открывает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hs2-lucifer-1-6-1",
+      "characterId": "hs2-lucifer",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Позволить Люциферу поцеловать Вики",
+      "diamonds": 33,
+      "conditions": "Доступно при близких отношениях.",
+      "consequences": "Открывает раннее романтическое сближение.",
+      "status": "sourced",
+      "sources": [
+        "hs2-lucifer-route"
+      ]
+    },
+    {
+      "id": "hs2-lucifer-1-6-2",
+      "characterId": "hs2-lucifer",
+      "season": 1,
+      "episode": 6,
+      "order": 2,
+      "title": "Попросить Люцифера о поцелуе во второй сцене",
+      "diamonds": 153,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-lucifer-route"
+      ]
+    },
+    {
+      "id": "hs2-dino-1-7-1",
+      "characterId": "hs2-dino",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Ответить на чувства Дино поцелуем",
+      "diamonds": 46,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-dino-route"
+      ]
+    },
+    {
+      "id": "hs2-dino-2-1-1",
+      "characterId": "hs2-dino",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Поцеловать Дино наедине",
+      "diamonds": 157,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-dino-route"
+      ]
+    },
+    {
+      "id": "hs2-dino-2-7-1",
+      "characterId": "hs2-dino",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Поцеловать Дино при встрече",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-dino-route"
+      ]
+    },
+    {
+      "id": "hs2-mimi-1-7-1",
+      "characterId": "hs2-mimi",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Поцеловать Мими",
+      "diamonds": 26,
+      "conditions": "Нужны близкие отношения с Мими.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-mimi-route"
+      ]
+    },
+    {
+      "id": "hs2-mimi-3-5-1",
+      "characterId": "hs2-mimi",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Принять предложение Мими провести время вместе",
+      "diamonds": 28,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-astaroth-3-5"
+      ]
+    },
+    {
+      "id": "hs2-malbonte-1-6-1",
+      "characterId": "hs2-malbonte",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Ответить на поцелуй Мальбонте",
+      "diamonds": 67,
+      "conditions": "Доступно при близких отношениях.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-malbonte-route"
+      ]
+    },
+    {
+      "id": "hs2-war-1-8-1",
+      "characterId": "hs2-war",
+      "season": 1,
+      "episode": 8,
+      "order": 1,
+      "title": "Поцеловать Войну",
+      "diamonds": 55,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-war-route"
+      ]
+    },
+    {
+      "id": "hs2-hunger-2-7-1",
+      "characterId": "hs2-hunger",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Протянуть Голоду руку",
+      "diamonds": 34,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-hunger-route"
+      ]
+    },
+    {
+      "id": "hs2-hunger-2-9-1",
+      "characterId": "hs2-hunger",
+      "season": 2,
+      "episode": 9,
+      "order": 1,
+      "title": "Встретить Голода во сне",
+      "diamonds": 56,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-hunger-route"
+      ]
+    },
+    {
+      "id": "hs2-astaroth-2-4-1",
+      "characterId": "hs2-astaroth",
+      "season": 2,
+      "episode": 4,
+      "order": 1,
+      "title": "Остаться в объятиях Астарота",
+      "diamonds": 29,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-astaroth-route"
+      ]
+    },
+    {
+      "id": "hs2-astaroth-2-7-1",
+      "characterId": "hs2-astaroth",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Признать, что Вики скучала по Астароту",
+      "diamonds": 54,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hs2-astaroth-route"
+      ]
+    },
+    {
+      "id": "hs2-astaroth-3-5-1",
+      "characterId": "hs2-astaroth",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Попросить Астарота остаться",
+      "diamonds": 148,
+      "conditions": "Ветка Астарота.",
+      "consequences": "Открывает интимную сцену.",
+      "status": "sourced",
+      "sources": [
+        "hs2-astaroth-3-5"
+      ]
+    },
+    {
+      "id": "hsr-cain-2-3-1",
+      "characterId": "hsr-cain",
+      "season": 2,
+      "episode": 3,
+      "order": 1,
+      "title": "Первый поцелуй с Каином в душевой",
+      "diamonds": 100,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-cain-2-3"
+      ]
+    },
+    {
+      "id": "hsr-cain-3-1-1",
+      "characterId": "hsr-cain",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Поцелуй с Каином после закрепления отношений",
+      "diamonds": 27,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-cain-route"
+      ]
+    },
+    {
+      "id": "hsr-dmitry-3-3-1",
+      "characterId": "hsr-dmitry",
+      "season": 3,
+      "episode": 3,
+      "order": 1,
+      "title": "Поцеловать Дмитрия",
+      "diamonds": 50,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-dmitry-route"
+      ]
+    },
+    {
+      "id": "hsr-greg-1-3-1",
+      "characterId": "hsr-greg",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Позволить Грегу прижаться ближе",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-greg-route"
+      ]
+    },
+    {
+      "id": "hsr-greg-1-8-1",
+      "characterId": "hsr-greg",
+      "season": 1,
+      "episode": 8,
+      "order": 1,
+      "title": "Ответить Грегу на флирт",
+      "diamonds": 55,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-greg-route"
+      ]
+    },
+    {
+      "id": "hsr-anna-2-2-1",
+      "characterId": "hsr-anna",
+      "season": 2,
+      "episode": 2,
+      "order": 1,
+      "title": "Обнять Анну",
+      "diamonds": 44,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-anna-route"
+      ]
+    },
+    {
+      "id": "hsr-anna-2-7-1",
+      "characterId": "hsr-anna",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Прикоснуться к Анне",
+      "diamonds": 96,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-anna-route"
+      ]
+    },
+    {
+      "id": "hsr-anna-2-7-2",
+      "characterId": "hsr-anna",
+      "season": 2,
+      "episode": 7,
+      "order": 2,
+      "title": "Провести больше времени за разговором с Анной",
+      "diamonds": 34,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-anna-route"
+      ]
+    },
+    {
+      "id": "hsr-anna-3-4-1",
+      "characterId": "hsr-anna",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Поцеловать Анну",
+      "diamonds": 31,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-anna-route"
+      ]
+    },
+    {
+      "id": "hsr-yan-2-4-1",
+      "characterId": "hsr-yan",
+      "season": 2,
+      "episode": 4,
+      "order": 1,
+      "title": "Согласиться на предложение Яна",
+      "diamonds": 49,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-yan-route"
+      ]
+    },
+    {
+      "id": "hsr-boris-1-10-1",
+      "characterId": "hsr-boris",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Поцеловать Бориса",
+      "diamonds": 50,
+      "conditions": "Нужны мужские линии, близкие отношения и Милосердие.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-boris-route"
+      ]
+    },
+    {
+      "id": "hsr-boris-2-9-1",
+      "characterId": "hsr-boris",
+      "season": 2,
+      "episode": 9,
+      "order": 1,
+      "title": "Позволить Борису прикоснуться к Лэйн",
+      "diamonds": 18,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-boris-route"
+      ]
+    },
+    {
+      "id": "hsr-boris-3-10-1",
+      "characterId": "hsr-boris",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Согласиться на танец с Борисом",
+      "diamonds": 157,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hsr-boris-route"
+      ]
+    },
+    {
+      "id": "hsr-abel-3-7-1",
+      "characterId": "hsr-abel",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Позволить поцелую с Авелем случиться",
+      "diamonds": 20,
+      "conditions": "Сцена на ветке Каина при близости с обоими.",
+      "consequences": "Закрывает романтическое прощание с Каином в финале.",
+      "status": "sourced",
+      "sources": [
+        "hsr-abel-3-7"
+      ]
+    },
+    {
+      "id": "dracula-vlad-3-4-1",
+      "characterId": "dracula-vlad",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Обнять Влада через покрывало",
+      "diamonds": 29,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-vlad-route"
+      ]
+    },
+    {
+      "id": "dracula-vlad-4-21-1",
+      "characterId": "dracula-vlad",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Присоединиться к Владу в эпилоге",
+      "diamonds": 100,
+      "conditions": "Ветка Влада.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-vlad-route"
+      ]
+    },
+    {
+      "id": "dracula-leo-1-2-1",
+      "characterId": "dracula-leo",
+      "season": 1,
+      "episode": 2,
+      "order": 1,
+      "title": "Коснуться Лео во время сближения",
+      "diamonds": 23,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-leo-route"
+      ]
+    },
+    {
+      "id": "dracula-leo-4-21-1",
+      "characterId": "dracula-leo",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Остаться с Лео наедине в эпилоге",
+      "diamonds": 150,
+      "conditions": "Ветка Лео.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-leo-route"
+      ]
+    },
+    {
+      "id": "dracula-sandra-1-3-1",
+      "characterId": "dracula-sandra",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Ответить на ласку Сандры",
+      "diamonds": 20,
+      "conditions": "Ранее нужно начать флиртовать с Сандрой.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-sandra-route"
+      ]
+    },
+    {
+      "id": "dracula-sandra-4-21-1",
+      "characterId": "dracula-sandra",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Растопить печь и побыть с Сандрой",
+      "diamonds": 100,
+      "conditions": "Ветка Сандры.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-sandra-route"
+      ]
+    },
+    {
+      "id": "dracula-noe-2-10-1",
+      "characterId": "dracula-noe",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Решить остаться с Ноэ",
+      "diamonds": 32,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-noe-route"
+      ]
+    },
+    {
+      "id": "dracula-noe-4-21-1",
+      "characterId": "dracula-noe",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Продолжить встречу с Ноэ в доме",
+      "diamonds": 100,
+      "conditions": "Ветка Ноэ.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-noe-route"
+      ]
+    },
+    {
+      "id": "dracula-mehmed-4-3-1",
+      "characterId": "dracula-mehmed",
+      "season": 4,
+      "episode": 3,
+      "order": 1,
+      "title": "Дать Мехмеду понять, что Лайя хочет поцелуя",
+      "diamonds": 50,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-mehmed-route"
+      ]
+    },
+    {
+      "id": "dracula-mehmed-4-11-1",
+      "characterId": "dracula-mehmed",
+      "season": 4,
+      "episode": 11,
+      "order": 1,
+      "title": "Продолжить поцелуй с Мехмедом",
+      "diamonds": 27,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-mehmed-route"
+      ]
+    },
+    {
+      "id": "dracula-mehmed-4-21-1",
+      "characterId": "dracula-mehmed",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Провести вечер наедине с Мехмедом",
+      "diamonds": 100,
+      "conditions": "Ветка Мехмеда.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-mehmed-route"
+      ]
+    },
+    {
+      "id": "dracula-hasan-3-3-1",
+      "characterId": "dracula-hasan",
+      "season": 3,
+      "episode": 3,
+      "order": 1,
+      "title": "Позволить Хасану поцеловать Лале",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-hasan-route"
+      ]
+    },
+    {
+      "id": "dracula-hasan-3-5-1",
+      "characterId": "dracula-hasan",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Принять объятия Хасана",
+      "diamonds": 32,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-hasan-route"
+      ]
+    },
+    {
+      "id": "dracula-hasan-3-8-1",
+      "characterId": "dracula-hasan",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Поцеловать Хасана в холодную ночь",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-hasan-route"
+      ]
+    },
+    {
+      "id": "dracula-hasan-4-21-1",
+      "characterId": "dracula-hasan",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Побыть вдвоём с Эзелем в финале",
+      "diamonds": 100,
+      "conditions": "Ветка Эзеля.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-hasan-route"
+      ]
+    },
+    {
+      "id": "dracula-septentrion-3-12-1",
+      "characterId": "dracula-septentrion",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Ответить на объятия Септентриона",
+      "diamonds": 26,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-septentrion-route"
+      ]
+    },
+    {
+      "id": "dracula-septentrion-4-21-1",
+      "characterId": "dracula-septentrion",
+      "season": 4,
+      "episode": 21,
+      "order": 1,
+      "title": "Поддержать игру Септентриона в эпилоге",
+      "diamonds": 100,
+      "conditions": "Требуется доступ к особому финалу советника.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "dracula-septentrion-route"
+      ]
+    },
+    {
+      "id": "theo-john-3-12-1",
+      "characterId": "theo-john",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Узнать, что приготовил Джон",
+      "diamonds": 69,
+      "conditions": "В финале активна ветка Джона.",
+      "consequences": "Он предлагает официально скрепить союз.",
+      "status": "sourced",
+      "sources": [
+        "theodora-end"
+      ]
+    },
+    {
+      "id": "hunt-alexander-3-9-1",
+      "characterId": "hunt-alexander",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Вспомнить с Александром Валенсию",
+      "diamonds": 29,
+      "conditions": "Ветка Александра.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt9"
+      ]
+    },
+    {
+      "id": "hunt-ellia-3-3-1",
+      "characterId": "hunt-ellia",
+      "season": 3,
+      "episode": 3,
+      "order": 1,
+      "title": "Поцеловать Эллиа после разговора",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hunt-ellia-3-8-1",
+      "characterId": "hunt-ellia",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Ответить на поцелуй Эллиа",
+      "diamonds": 12,
+      "conditions": "Если Агата уже с другим фаворитом, тот узнает о поцелуе.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt4"
+      ]
+    },
+    {
+      "id": "hunt-eva-2-5-1",
+      "characterId": "hunt-eva",
+      "season": 2,
+      "episode": 5,
+      "order": 1,
+      "title": "Предложить Еве спеть вместе",
+      "diamonds": 12,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt-eva"
+      ]
+    },
+    {
+      "id": "hunt-eva-2-5-2",
+      "characterId": "hunt-eva",
+      "season": 2,
+      "episode": 5,
+      "order": 2,
+      "title": "Сказать Еве о желании её поцеловать",
+      "diamonds": 18,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt-eva"
+      ]
+    },
+    {
+      "id": "hunt-eva-3-6-1",
+      "characterId": "hunt-eva",
+      "season": 3,
+      "episode": 6,
+      "order": 1,
+      "title": "Поцеловать Еву после признания",
+      "diamonds": 17,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt-eva-3-6"
+      ]
+    },
+    {
+      "id": "hunt2-eva-3-1-1",
+      "characterId": "hunt2-eva",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Провести время наедине с Евой",
+      "diamonds": 55,
+      "conditions": "Для романтического продолжения нужны близкие отношения.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt2-3-1"
+      ]
+    },
+    {
+      "id": "hunt2-rachel-3-10-1",
+      "characterId": "hunt2-rachel",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Рэйчел",
+      "diamonds": 101,
+      "conditions": "В финале активна ветка Рэйчел.",
+      "consequences": "Открывается романтическая кат-сцена.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-ending"
+      ]
+    },
+    {
+      "id": "hunt2-sam-2-3-1",
+      "characterId": "hunt2-sam",
+      "season": 2,
+      "episode": 3,
+      "order": 1,
+      "title": "Потянуться поцеловать Сэма",
+      "diamonds": 20,
+      "conditions": "Альтернатива более близкой сцене.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt2-sam-guide"
+      ]
+    },
+    {
+      "id": "hunt2-sam-2-3-2",
+      "characterId": "hunt2-sam",
+      "season": 2,
+      "episode": 3,
+      "order": 2,
+      "title": "Выбрать близость с Сэмом",
+      "diamonds": 100,
+      "conditions": "Альтернатива поцелую.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt2-sam-guide"
+      ]
+    },
+    {
+      "id": "hunt2-ellia-3-8-1",
+      "characterId": "hunt2-ellia",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Ответить взаимностью Эллиа",
+      "diamonds": 21,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt2-ellia-3-8"
+      ]
+    },
+    {
+      "id": "hunt2-ezra-2-10-1",
+      "characterId": "hunt2-ezra",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Принять предложение Эзры",
+      "diamonds": 157,
+      "conditions": "По ветке Эзры.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "hunt2-rachel-2-10"
+      ]
+    },
+    {
+      "id": "theo-lawrence-3-12-1",
+      "characterId": "theo-lawrence",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Лоуренсом в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-friedrich-3-12-1",
+      "characterId": "theo-friedrich",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Фридрихом в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-yoke-3-12-1",
+      "characterId": "theo-yoke",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Йоке в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-antonio-3-12-1",
+      "characterId": "theo-antonio",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Антонио в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-charlotte-3-12-1",
+      "characterId": "theo-charlotte",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Шарлоттой в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-blaine-3-12-1",
+      "characterId": "theo-blaine",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Встретиться с Блейном в финальных воспоминаниях",
+      "diamonds": 97,
+      "conditions": "Победить Властелина, выбрать смертность и вспомнить фаворита из первого или второго сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-marcel-3-12-1",
+      "characterId": "theo-marcel",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Поговорить о будущем с Марселем",
+      "diamonds": 69,
+      "conditions": "В финале активна ветка фаворита из третьего сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-marcel-3-12-2",
+      "characterId": "theo-marcel",
+      "season": 3,
+      "episode": 12,
+      "order": 2,
+      "title": "Подойти к Марселю после потери памяти",
+      "diamonds": 52,
+      "conditions": "Теодора спаслась, но не победила Властелина. В падении она подумала о фаворите из настоящего.",
+      "consequences": "Герои при встрече ощущают связь, хотя не узнают друг друга.",
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-jamie-3-12-1",
+      "characterId": "theo-jamie",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Поговорить о будущем с Джейми",
+      "diamonds": 69,
+      "conditions": "В финале активна ветка фаворита из третьего сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-jamie-3-12-2",
+      "characterId": "theo-jamie",
+      "season": 3,
+      "episode": 12,
+      "order": 2,
+      "title": "Подойти к Джейми после потери памяти",
+      "diamonds": 52,
+      "conditions": "Теодора спаслась, но не победила Властелина. В падении она подумала о фаворите из настоящего.",
+      "consequences": "Герои при встрече ощущают связь, хотя не узнают друг друга.",
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-darius-3-12-1",
+      "characterId": "theo-darius",
+      "season": 3,
+      "episode": 12,
+      "order": 1,
+      "title": "Поговорить о будущем с Дариусом",
+      "diamonds": 69,
+      "conditions": "В финале активна ветка фаворита из третьего сезона.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "theo-darius-3-12-2",
+      "characterId": "theo-darius",
+      "season": 3,
+      "episode": 12,
+      "order": 2,
+      "title": "Подойти к Дариусу после потери памяти",
+      "diamonds": 52,
+      "conditions": "Теодора спаслась, но не победила Властелина. В падении она подумала о фаворите из настоящего.",
+      "consequences": "Герои при встрече ощущают связь, хотя не узнают друг друга.",
+      "status": "sourced",
+      "sources": [
+        "theodora-past"
+      ]
+    },
+    {
+      "id": "hunt2-alexander-3-10-1",
+      "characterId": "hunt2-alexander",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Александром",
+      "diamonds": 101,
+      "conditions": "В финале активна соответствующая романтическая ветка.",
+      "consequences": "Включает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-3-10"
+      ]
+    },
+    {
+      "id": "hunt2-sam-3-10-1",
+      "characterId": "hunt2-sam",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Сэмом",
+      "diamonds": 101,
+      "conditions": "В финале активна соответствующая романтическая ветка.",
+      "consequences": "Включает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-3-10"
+      ]
+    },
+    {
+      "id": "hunt2-ellia-3-10-1",
+      "characterId": "hunt2-ellia",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Эллиа",
+      "diamonds": 101,
+      "conditions": "В финале активна соответствующая романтическая ветка.",
+      "consequences": "Включает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-3-10"
+      ]
+    },
+    {
+      "id": "hunt2-eva-3-10-1",
+      "characterId": "hunt2-eva",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Евой",
+      "diamonds": 101,
+      "conditions": "В финале активна соответствующая романтическая ветка.",
+      "consequences": "Включает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-ending"
+      ]
+    },
+    {
+      "id": "hunt2-ezra-3-10-1",
+      "characterId": "hunt2-ezra",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Провести финальный вечер наедине с Эзрой",
+      "diamonds": 101,
+      "conditions": "В финале активна соответствующая романтическая ветка.",
+      "consequences": "Включает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "hunt2-3-10"
+      ]
+    },
+    {
+      "id": "astrea-david-1-1-13-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 1,
+      "order": 1,
+      "title": "Попросить Давида рассказать о себе",
+      "diamonds": 55,
+      "conditions": "В сцене знакомства включены мужские линии. Для улучшения нужны все три варианта беседы.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-1-13-2",
+      "characterId": "david",
+      "season": 1,
+      "episode": 1,
+      "order": 2,
+      "title": "Попросить Давида приготовить его особый коктейль",
+      "diamonds": 64,
+      "conditions": "Один из трёх вариантов беседы при знакомстве.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-2-8-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 2,
+      "order": 1,
+      "title": "Остаться в объятиях Давида",
+      "diamonds": 26,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-2",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-3-8-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Согласиться потанцевать с Давидом",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": "Открывает кат-сцену танца и сближает Одри с Давидом.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-3",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-5-7-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 5,
+      "order": 1,
+      "title": "Остаться рядом с Давидом",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-5",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-7-9-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Затеять с Давидом спор из-за кнопки",
+      "diamonds": 66,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-7-10-2",
+      "characterId": "david",
+      "season": 1,
+      "episode": 7,
+      "order": 2,
+      "title": "Сказать Давиду то, о чём Одри умолчала",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-8-18-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 8,
+      "order": 1,
+      "title": "Сделать комплимент Давиду",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-8",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-8-18-2",
+      "characterId": "david",
+      "season": 1,
+      "episode": 8,
+      "order": 2,
+      "title": "Узнать Давида ближе на вечере",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-8",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-1-10-13-1",
+      "characterId": "david",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Поцеловать Давида в щёку",
+      "diamonds": 28,
+      "conditions": "В 1×09 Одри обращалась к Давиду за помощью.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-10",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-1-3-1",
+      "characterId": "david",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Остановить Давида и поговорить с ним",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-2-6-1",
+      "characterId": "david",
+      "season": 2,
+      "episode": 2,
+      "order": 1,
+      "title": "Попросить первого поцелуя",
+      "diamonds": 63,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-2",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-5-7-1",
+      "characterId": "david",
+      "season": 2,
+      "episode": 5,
+      "order": 1,
+      "title": "Спуститься к Давиду для разговора",
+      "diamonds": 28,
+      "conditions": null,
+      "consequences": "Открывает второй платный выбор с Давидом в этой серии.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-5-22-2",
+      "characterId": "david",
+      "season": 2,
+      "episode": 5,
+      "order": 2,
+      "title": "Попросить Давида помочь и поцеловать его",
+      "diamonds": 72,
+      "conditions": null,
+      "consequences": "Открывает сцену поцелуя.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-7-7-1",
+      "characterId": "david",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Запереть дверь, чтобы побыть с Давидом вдвоём",
+      "diamonds": 46,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-7-10-2",
+      "characterId": "david",
+      "season": 2,
+      "episode": 7,
+      "order": 2,
+      "title": "Выбрать близость с Давидом",
+      "diamonds": 74,
+      "conditions": "Запереть дверь за 46 алмазов и продолжить свидание. Можно также взять отдельную сцену объятий.",
+      "consequences": "Открывает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-2-7-10-3",
+      "characterId": "david",
+      "season": 2,
+      "episode": 7,
+      "order": 3,
+      "title": "Остаться в объятиях Давида",
+      "diamonds": 74,
+      "conditions": "Запереть дверь за 46 алмазов и продолжить свидание. Можно также взять отдельную сцену близости.",
+      "consequences": "Открывает кат-сцену объятий.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-3-1-2-1",
+      "characterId": "david",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Позвать Давида к себе",
+      "diamonds": 157,
+      "conditions": "Доступно по романтической ветке.",
+      "consequences": "Открывается первая интимная сцена с Давидом.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-1",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-3-4-17-1",
+      "characterId": "david",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Навестить Давида",
+      "diamonds": 101,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-4",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-3-7-9-1",
+      "characterId": "david",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Предложить Давиду принять душ вместе",
+      "diamonds": 66,
+      "conditions": "На ветке Давида обе платные сцены доступны в рамках одного свидания.",
+      "consequences": "Вместе с двумя другими вариантами общения укрепляет отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-3-7-9-2",
+      "characterId": "david",
+      "season": 3,
+      "episode": 7,
+      "order": 2,
+      "title": "Провести время с Давидом за вином",
+      "diamonds": 54,
+      "conditions": "На ветке Давида обе платные сцены доступны в рамках одного свидания.",
+      "consequences": "Вместе с двумя другими вариантами общения укрепляет отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-7",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-david-3-8-7-1",
+      "characterId": "david",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Попытаться успокоить Давида",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-8",
+        "astrea-david-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-2-16-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 2,
+      "order": 1,
+      "title": "Поинтересоваться травмой Кассиэля",
+      "diamonds": 26,
+      "conditions": "Нужно остаться с Кассиэлем и выбрать все три варианта разговора.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-2",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-2-16-2",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 2,
+      "order": 2,
+      "title": "Попытаться понять Кассиэля",
+      "diamonds": 44,
+      "conditions": "Нужно остаться с Кассиэлем и выбрать все три варианта разговора.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-2",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-3-11-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Довериться Кассиэлю",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-3",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-4-13-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 4,
+      "order": 1,
+      "title": "Позволить Кассиэлю помочь преодолеть препятствие",
+      "diamonds": 71,
+      "conditions": null,
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-4",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-4-17-2",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 4,
+      "order": 2,
+      "title": "Протянуть руку волку рядом с Кассиэлем",
+      "diamonds": 149,
+      "conditions": null,
+      "consequences": "Открывает дополнительное улучшение отношений в 1×08 и влияет на дальнейшие события.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-4",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-5-7-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 5,
+      "order": 1,
+      "title": "Отправиться следом за Кассиэлем",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-5",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-6-4-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Ответить Кассиэлю отрицательным жестом",
+      "diamonds": 47,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-6",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-7-4-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Помочь Кассиэлю",
+      "diamonds": 66,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-7",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-9-19-1",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 9,
+      "order": 1,
+      "title": "Вмешаться и помочь Кассиэлю",
+      "diamonds": 56,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-9",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-1-9-19-2",
+      "characterId": "cassiel",
+      "season": 1,
+      "episode": 9,
+      "order": 2,
+      "title": "Отвлечь собеседницу Кассиэля",
+      "diamonds": 18,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-9",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-1-4-1",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Подойти к Кассиэлю",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-1-19-2",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 1,
+      "order": 2,
+      "title": "Узнать, как он себя чувствует",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-1-19-3",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 1,
+      "order": 3,
+      "title": "Предложить Кассиэлю чашку кофе",
+      "diamonds": 76,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-4-17-2",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 4,
+      "order": 2,
+      "title": "Попросить Кассиэля побыть рядом",
+      "diamonds": 51,
+      "conditions": "Открывается после разговора за 31 алмаз в этой же серии.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-4",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-5-24-1",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 5,
+      "order": 1,
+      "title": "Дать Кассиэлю рассказать о себе",
+      "diamonds": 22,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-5-25-2",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 5,
+      "order": 2,
+      "title": "Попросить его застегнуть амулет",
+      "diamonds": 22,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-6-4-1",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 6,
+      "order": 1,
+      "title": "Прижаться к Кассиэлю",
+      "diamonds": 97,
+      "conditions": "Открывается при близких отношениях.",
+      "consequences": "Открывает первый поцелуй.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-8-19-1",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 8,
+      "order": 1,
+      "title": "Ответить Кассиэлю согласием",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-8",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-2-9-3-1",
+      "characterId": "cassiel",
+      "season": 2,
+      "episode": 9,
+      "order": 1,
+      "title": "Побыть вдвоём с Кассиэлем",
+      "diamonds": 44,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-9",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-1-6-1",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Принять вызов Кассиэля на полу",
+      "diamonds": 64,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-1",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-1-6-2",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 1,
+      "order": 2,
+      "title": "Ответить шуткой на вызов Кассиэля",
+      "diamonds": 55,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-1",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-3-8-1",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 3,
+      "order": 1,
+      "title": "Предложить Кассиэлю переночевать в номере",
+      "diamonds": 150,
+      "conditions": "Требуется его романтическая ветка.",
+      "consequences": "Открывается романтическая кат-сцена.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-3",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-3-15-2",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 3,
+      "order": 2,
+      "title": "Увидеть воспоминание Кассиэля об Авиле",
+      "diamonds": 50,
+      "conditions": null,
+      "consequences": "Одри узнаёт подробности гибели сестры Кассиэля, отношения улучшаются.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-3",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-7-4-1",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Убежать вместе к беседке",
+      "diamonds": 66,
+      "conditions": "Ветка Кассиэля.",
+      "consequences": "Укрепляет романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-7",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-9-13-1",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Помочь Кассиэлю снять рубашку",
+      "diamonds": 64,
+      "conditions": "Один из трёх вариантов совместной сцены. Для полного улучшения нужны все три.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-9",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-cassiel-3-9-13-2",
+      "characterId": "cassiel",
+      "season": 3,
+      "episode": 9,
+      "order": 2,
+      "title": "Выбрать шутливую сцену с сиропом",
+      "diamonds": 56,
+      "conditions": "Один из трёх вариантов совместной сцены. Для полного улучшения нужны все три.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-9",
+        "astrea-cassiel-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-1-11-1",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 1,
+      "order": 1,
+      "title": "Задержать Микаэля разговором",
+      "diamonds": 55,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-1-11-2",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 1,
+      "order": 2,
+      "title": "Обратить внимание Микаэля на его волосы",
+      "diamonds": 64,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-3-2-1",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Сделать вид, что Одри спит рядом с Микаэлем",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-3",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-5-14-1",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 5,
+      "order": 1,
+      "title": "Узнать о самом Микаэле",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-5",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-5-14-2",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 5,
+      "order": 2,
+      "title": "Поговорить с Микаэлем о книге",
+      "diamonds": 52,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-5",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-8-21-1",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 8,
+      "order": 1,
+      "title": "Пригласить Микаэля танцевать",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-8",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-8-21-2",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 8,
+      "order": 2,
+      "title": "Предложить Микаэлю перекусить вместе",
+      "diamonds": 21,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-8",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-1-10-22-1",
+      "characterId": "mikael",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Продолжить разговор с Микаэлем",
+      "diamonds": 23,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-10",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-1-1-1",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Узнать, о чём думает Микаэль",
+      "diamonds": 76,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-2-8-1",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 2,
+      "order": 1,
+      "title": "Решиться поделиться чувствами с Микаэлем",
+      "diamonds": 56,
+      "conditions": "Нужна романтическая близость с Микаэлем.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-2",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-4-14-1",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 4,
+      "order": 1,
+      "title": "Поинтересоваться, где его крылья",
+      "diamonds": 51,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-4",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-6-15-1",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 6,
+      "order": 1,
+      "title": "Попытаться вызвать у Микаэля ревность",
+      "diamonds": 67,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-8-14-1",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 8,
+      "order": 1,
+      "title": "Попросить Микаэля показать воспоминания",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": "Открывает следующий разговор наедине.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-8",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-2-8-17-2",
+      "characterId": "mikael",
+      "season": 2,
+      "episode": 8,
+      "order": 2,
+      "title": "Решиться сказать о чувствах",
+      "diamonds": 95,
+      "conditions": "Доступно при близких отношениях с Микаэлем.",
+      "consequences": "Сцена первого поцелуя.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-8",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-1-12-1",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Подойти к Микаэлю ближе",
+      "diamonds": 33,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-1",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-2-8-1",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 2,
+      "order": 1,
+      "title": "Самой потянуться к Микаэлю",
+      "diamonds": 142,
+      "conditions": "По его романтической ветке.",
+      "consequences": "Первая интимная сцена.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-2",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-4-16-1",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Прижаться к Микаэлю",
+      "diamonds": 71,
+      "conditions": "Один из трёх вариантов встречи с Микаэлем.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-4",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-4-16-2",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 4,
+      "order": 2,
+      "title": "Помочь Микаэлю намылиться",
+      "diamonds": 49,
+      "conditions": "Один из трёх вариантов встречи с Микаэлем.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-4",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-6-13-1",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 6,
+      "order": 1,
+      "title": "Остаться с Микаэлем до собрания",
+      "diamonds": 73,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-6",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-mikael-3-9-8-1",
+      "characterId": "mikael",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Показать Микаэлю то, о чём говорит Одри",
+      "diamonds": 56,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-9",
+        "astrea-mikael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-1-15-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 1,
+      "order": 1,
+      "title": "Дослушать произведение Рафаила",
+      "diamonds": 55,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-1-15-2",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 1,
+      "order": 2,
+      "title": "Поделиться с Рафаилом мечтой сыграть на инструменте",
+      "diamonds": 64,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-1",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-2-3-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 2,
+      "order": 1,
+      "title": "Поддержать Рафаила",
+      "diamonds": 26,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-2",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-3-15-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Остаться в объятиях Рафаила",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-3",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-4-11-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 4,
+      "order": 1,
+      "title": "Позволить Рафаилу стать ближе",
+      "diamonds": 71,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-4",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-6-6-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Отвлечься с Рафаилом на музыку",
+      "diamonds": 73,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-6",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-8-3-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 8,
+      "order": 1,
+      "title": "Задержаться рядом с Рафаилом",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-8",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-10-5-1",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Предложить Рафаилу погадать",
+      "diamonds": 28,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-10",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-1-10-7-2",
+      "characterId": "raphael",
+      "season": 1,
+      "episode": 10,
+      "order": 2,
+      "title": "Продолжить личную сцену после гадания",
+      "diamonds": 77,
+      "conditions": "Открывается после предложения погадать за 28 алмазов.",
+      "consequences": "Даёт кат-сцену и улучшает отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-10",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-3-19-1",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 3,
+      "order": 1,
+      "title": "Спросить Рафаила о вещах в комнате",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-3",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-3-19-2",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 3,
+      "order": 2,
+      "title": "Спросить о кристалле в руках Рафаила",
+      "diamonds": 70,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-3",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-6-17-1",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 6,
+      "order": 1,
+      "title": "Коснуться лица Рафаила",
+      "diamonds": 67,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-6-17-2",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 6,
+      "order": 2,
+      "title": "Прикоснуться к его руке",
+      "diamonds": 53,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-7-3-1",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Попросить Рафаила лечь рядом",
+      "diamonds": 74,
+      "conditions": "В этой серии доступна романтическая линия с Рафаилом.",
+      "consequences": "Открывается отдельный выбор между поцелуем и прикосновением без дополнительной платы.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-7",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-10-12-1",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Попробовать сохранить роман с Рафаилом",
+      "diamonds": 17,
+      "conditions": "При угрозе разрыва после сближения с другим фаворитом.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-10",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-2-10-13-2",
+      "characterId": "raphael",
+      "season": 2,
+      "episode": 10,
+      "order": 2,
+      "title": "Признаться Рафаилу в любви",
+      "diamonds": 157,
+      "conditions": "Рафаил выбран фаворитом и отношения сохранены.",
+      "consequences": "Открывается интимная сцена.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-10",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-2-12-1",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 2,
+      "order": 1,
+      "title": "Остаться с Рафаилом",
+      "diamonds": 26,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-2",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-5-7-1",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Спросить о его жизни в раю",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-5",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-5-7-2",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 5,
+      "order": 2,
+      "title": "Продолжить заботиться о Рафаиле",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-5",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-7-6-1",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Пригласить Рафаила войти",
+      "diamonds": 66,
+      "conditions": "Ветка Рафаила.",
+      "consequences": "Улучшает романтические отношения.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-7",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-raphael-3-8-11-1",
+      "characterId": "raphael",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Провести вечер вдвоём с Рафаилом",
+      "diamonds": 75,
+      "conditions": "Ветка Рафаила.",
+      "consequences": "Открывает романтическую кат-сцену.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-8",
+        "astrea-raphael-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-4-6-1",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 4,
+      "order": 1,
+      "title": "Предложить Фелонии держаться вместе",
+      "diamonds": 49,
+      "conditions": "Включены женские линии. Для полного улучшения нужны все три варианта беседы.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-4",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-4-6-2",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 4,
+      "order": 2,
+      "title": "Попросить Фелонию дать урок обращения с оружием",
+      "diamonds": 71,
+      "conditions": "Включены женские линии. Для полного улучшения нужны все три варианта беседы.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-4",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-5-12-1",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 5,
+      "order": 1,
+      "title": "Остаться рядом с Фелонией",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-5",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-7-20-1",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Взять Фелонию за руку",
+      "diamonds": 54,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-7",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-9-14-1",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 9,
+      "order": 1,
+      "title": "Попробовать угощение первой",
+      "diamonds": 31,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-9",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-1-9-14-2",
+      "characterId": "felonia",
+      "season": 1,
+      "episode": 9,
+      "order": 2,
+      "title": "Покормить Фелонию",
+      "diamonds": 56,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-9",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-3-11-1",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 3,
+      "order": 2,
+      "title": "Обнять Фелонию",
+      "diamonds": 50,
+      "conditions": "Доступно после согласия побыть с Фелонией за 30 алмазов.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-3",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-5-10-1",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 5,
+      "order": 1,
+      "title": "Спросить Фелонию о семье",
+      "diamonds": 28,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-5-13-2",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 5,
+      "order": 2,
+      "title": "Признаться Фелонии в симпатии",
+      "diamonds": 72,
+      "conditions": "Романтическая линия с Фелонией доступна.",
+      "consequences": "Открывает сцену первого поцелуя.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-5",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-9-12-1",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 9,
+      "order": 1,
+      "title": "Выбрать страстный вариант сближения с Фелонией",
+      "diamonds": 76,
+      "conditions": null,
+      "consequences": "Улучшает отношения с Фелонией. Если Одри близка с Рафаилом, последствия появятся в 2×10.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-9",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-9-12-2",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 9,
+      "order": 2,
+      "title": "Выбрать нежный вариант сближения с Фелонией",
+      "diamonds": 44,
+      "conditions": null,
+      "consequences": "Улучшает отношения с Фелонией. Если Одри близка с Рафаилом, последствия появятся в 2×10.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-9",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-2-10-3-1",
+      "characterId": "felonia",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Предложить Фелонии составить компанию",
+      "diamonds": 17,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-10",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-2-14-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 2,
+      "order": 1,
+      "title": "Сказать, что Одри останется на её стороне",
+      "diamonds": 26,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-2",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-5-15-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Вытереть кровь у Фелонии",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-5",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-6-4-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 6,
+      "order": 1,
+      "title": "Лечь рядом с Фелонией",
+      "diamonds": 103,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-6",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-6-4-2",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 6,
+      "order": 2,
+      "title": "Предложить Фелонии сбежать вдвоём",
+      "diamonds": 73,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-6",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-6-9-3",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 6,
+      "order": 3,
+      "title": "Согласиться на личный момент с Фелонией",
+      "diamonds": 47,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-6",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-8-13-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Дождаться Фелонии в постели",
+      "diamonds": 75,
+      "conditions": "Ветка Фелонии.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-8",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-9-8-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Показать Фелонии то, о чём говорит Одри",
+      "diamonds": 56,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-9",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-felonia-3-10-15-1",
+      "characterId": "felonia",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Полететь вместе с Фелонией",
+      "diamonds": 50,
+      "conditions": null,
+      "consequences": "Открывает сцену совместного полёта и поцелуя.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-felonia-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-1-6-15-1",
+      "characterId": "malek",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Попробовать узнать Малека ближе",
+      "diamonds": 73,
+      "conditions": "После знакомства нужно задержаться на разговор и выбрать все три вопроса.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-6",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-1-6-15-2",
+      "characterId": "malek",
+      "season": 1,
+      "episode": 6,
+      "order": 2,
+      "title": "Спросить, рискует ли он карьерой ради Одри",
+      "diamonds": 47,
+      "conditions": "После знакомства нужно задержаться на разговор и выбрать все три вопроса.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-1-6",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-1-13-1",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Решиться продолжить разговор с Малеком",
+      "diamonds": 45,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-1",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-4-5-1",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 4,
+      "order": 1,
+      "title": "Признаться, что мысли о Малеке волнуют Одри",
+      "diamonds": 51,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-4",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-6-10-1",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 6,
+      "order": 1,
+      "title": "Поговорить с Малеком о его уверенности в себе",
+      "diamonds": 53,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-6-10-2",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 6,
+      "order": 2,
+      "title": "Обсудить с Малеком запретные ритуалы",
+      "diamonds": 67,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-6",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-9-13-1",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 9,
+      "order": 1,
+      "title": "Согласиться на близость с Малеком",
+      "diamonds": 144,
+      "conditions": "Нужны близкие отношения с Малеком, открывается после разговора в этой серии.",
+      "consequences": "Может закрыть отношения с Микаэлем и Фелонией, а позднее — с Давидом или Кассиэлем.",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-9",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-2-10-21-1",
+      "characterId": "malek",
+      "season": 2,
+      "episode": 10,
+      "order": 1,
+      "title": "Напомнить Малеку о прошедшей встрече",
+      "diamonds": 32,
+      "conditions": "Доступно после сближения с ним в 2×09.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-2-10",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-2-11-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 2,
+      "order": 1,
+      "title": "Позволить Малеку прикоснуться к Одри",
+      "diamonds": 77,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-2",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-2-11-2",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 2,
+      "order": 2,
+      "title": "Представить Малека покорённым",
+      "diamonds": 44,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-2",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-4-3-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Прочитать послание Малека",
+      "diamonds": 29,
+      "conditions": "Улучшение также может быть дружеским; запись относится к романтическому маршруту.",
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-4",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-5-2-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 5,
+      "order": 1,
+      "title": "Ответить Малеку согласием",
+      "diamonds": 68,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-5",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-7-13-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Предупредить Малека",
+      "diamonds": 96,
+      "conditions": "Ветка Малека.",
+      "consequences": "Один из шагов к достижению «Сердце бездны».",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-7",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-9-3-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Сказать Малеку о желании остаться с ним",
+      "diamonds": 64,
+      "conditions": null,
+      "consequences": null,
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-9",
+        "astrea-malek-route"
+      ]
+    },
+    {
+      "id": "astrea-malek-3-10-12-1",
+      "characterId": "malek",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Принять Малека в его истинной ипостаси",
+      "diamonds": 101,
+      "conditions": "Ветка Малека.",
+      "consequences": "Вместе с предупреждением в 3×07 открывает возможность получить «Сердце бездны».",
+      "status": "sourced",
+      "sources": [
+        "astrea-episode-3-10",
+        "astrea-malek-route"
+      ]
+    },
     {
       "id": "lucifer-3-6",
       "characterId": "lucifer",

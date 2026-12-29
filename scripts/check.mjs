@@ -69,6 +69,7 @@ for (const story of stories) {
   assert(positiveInt(story.seasons), `${story.id}: проверьте число сезонов`);
   if (story.aliases) assert(story.aliases.every(definedText), `${story.id}: проверьте варианты названия`);
   checkSources(story.sources, story.id);
+  if (story.coverSource) checkSources([story.coverSource], `${story.id}.coverSource`);
   await checkImage(story.cover, story.id);
   assert.equal(getRoute(`#/stories/${story.id}`).id, story.id);
 }
@@ -81,6 +82,8 @@ for (const character of characters) {
   assert(definedText(character.name), `${id}: отсутствует имя`);
   assert.equal(getRoute(`#/favorites/${id}`).id, id);
   checkSources(character.sources, id);
+  if (character.portraitSource) checkSources([character.portraitSource], `${id}.portraitSource`);
+  assert(character.routeType == null || ["limited", "encounter"].includes(character.routeType), `${id}: проверьте тип ветки`);
   await checkImage(character.portrait, id);
   checkFact(profile.age, `${id}.age`, value => positiveInt(value) || definedText(value));
   checkFact(profile.height, `${id}.height`, positiveInt);
@@ -112,9 +115,12 @@ for (const scene of interactions.scenes) {
   assert(scene.diamonds == null || positiveInt(scene.diamonds), `${scene.id}: цена должна быть положительным числом или null`);
   assert(definedText(scene.title) && sceneStatuses.has(scene.status), `${scene.id}: проверьте название и статус`);
   checkSources(scene.sources, scene.id, scene.status === "sourced");
-  const slot = [scene.characterId, scene.season, scene.episode, scene.order].join("/");
-  assert(!sceneSlots.has(slot), `${scene.id}: две сцены занимают одну позицию ${slot}`);
-  sceneSlots.add(slot);
+  for (const id of [scene.characterId, ...(scene.alsoCharacterIds ?? [])]) {
+    assert(characterIndex.get(id)?.storyId === story.id, `${scene.id}: участники должны принадлежать одной истории`);
+    const slot = [id, scene.season, scene.episode, scene.order].join("/");
+    assert(!sceneSlots.has(slot), `${scene.id}: две сцены занимают одну позицию ${slot}`);
+    sceneSlots.add(slot);
+  }
 }
 
 for (const [id, entry] of Object.entries(interactions.coverage)) {

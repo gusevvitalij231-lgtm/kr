@@ -1,5 +1,2307 @@
 [
   {
+    "id": "hunt2-edward",
+    "storyId": "chasing-you-2",
+    "name": "Эдвард Кадоган",
+    "subtitle": "Близнец Кристофера",
+    "tone": "wine",
+    "sources": [
+      "hunt2-twins-guide",
+      "hunt2-ending"
+    ],
+    "portrait": null,
+    "profile": {},
+    "plot": {
+      "firstRomance": null
+    },
+    "romance": {
+      "description": "Агата может сблизиться с обоими Кадоганами. Совместные сцены доступны в цирковой линии, а отдельная финальная встреча — на пути одиночки.",
+      "behavior": null,
+      "features": "Совместная линия с Кристофером. В финале важно, чтобы Агата спасла Эллу и не выдала руководство цирка.",
+      "tags": [
+        "complex"
+      ],
+      "sources": [
+        "hunt2-twins-guide",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "routeType": "limited"
+  },
+  {
+    "id": "hunt2-christopher",
+    "storyId": "chasing-you-2",
+    "name": "Кристофер Кадоган",
+    "subtitle": "Близнец Эдварда",
+    "tone": "plum",
+    "sources": [
+      "hunt2-twins-guide",
+      "hunt2-ending",
+      "hunt2-christopher-official"
+    ],
+    "portrait": null,
+    "profile": {},
+    "plot": {
+      "firstRomance": null,
+      "traits": {
+        "value": "Вежливый, тихий и сдержанный при знакомстве.",
+        "sources": ["hunt2-christopher-official"]
+      }
+    },
+    "romance": {
+      "description": "Агата может сблизиться с обоими Кадоганами. Совместные сцены доступны в цирковой линии, а отдельная финальная встреча — на пути одиночки.",
+      "behavior": null,
+      "features": "Совместная линия с Эдвардом. Продолжение зависит от отношений с обоими братьями и судьбы цирка.",
+      "tags": [
+        "complex"
+      ],
+      "sources": [
+        "hunt2-twins-guide",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "routeType": "limited"
+  },
+  {
+    "id": "david",
+    "storyId": "astreas-broken-heart",
+    "name": "Давид",
+    "subtitle": "Юрист «Астреи»",
+    "tone": "wine",
+    "sources": [
+      "astrea-david-route",
+      "astrea-david-bio"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-david-aaa37eba.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 189,
+        "sources": [
+          "astrea-david-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Стрелец",
+        "sources": [
+          "astrea-david-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Юрист «Астреи»",
+          "sources": [
+            "astrea-david-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-david-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-david-route"
+        ]
+      },
+      "traits": {
+        "value": "Легко заводит разговор, любит шутить и привлекает внимание ещё при знакомстве.",
+        "sources": [
+          "astrea-david-route",
+          "astrea-david-bio"
+        ]
+      },
+      "interests": {
+        "value": "Любит вкус виски и умеет готовить коктейли.",
+        "sources": [
+          "astrea-david-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Поначалу Давид сближается с Одри через шутки и флирт. Когда она начинает ему доверять, разговоры становятся серьёзнее.",
+      "behavior": "Замечает, когда Одри нужна помощь, и охотно сам делает первые шаги.",
+      "features": "Первый поцелуй приходится на 2×02. Решение в 2×10 закрепляет ветку. Позднее близость с Малеком может поставить отношения под угрозу. Уже в первой серии Одри может выбрать мужские линии. Чтобы получить улучшение при знакомстве, нужно завершить все три варианта беседы.",
+      "tags": [
+        "passionate",
+        "caring",
+        "romantic"
+      ],
+      "sources": [
+        "astrea-david-route",
+        "astrea-david-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "cassiel",
+    "storyId": "astreas-broken-heart",
+    "name": "Кассиэль",
+    "subtitle": "Сотрудник «Астреи»",
+    "tone": "teal",
+    "sources": [
+      "astrea-cassiel-route",
+      "astrea-cassiel-bio"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-cassiel-72be8439.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 190,
+        "sources": [
+          "astrea-cassiel-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Скорпион",
+        "sources": [
+          "astrea-cassiel-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Сотрудник «Астреи»",
+          "sources": [
+            "astrea-cassiel-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-cassiel-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 2,
+        "sources": [
+          "astrea-cassiel-route"
+        ]
+      },
+      "traits": {
+        "value": "Держит дистанцию с незнакомыми людьми и охотно заботится о животных.",
+        "sources": [
+          "astrea-cassiel-route",
+          "astrea-cassiel-bio"
+        ]
+      },
+      "interests": {
+        "value": "Любит бывать в саду при особняке и предпочитает американо без сахара.",
+        "sources": [
+          "astrea-cassiel-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Одри постепенно сближается с Кассиэлем, узнавая о его прошлом и причинах его настороженности.",
+      "behavior": "Привязанность выражает действиями, а говорить о чувствах начинает, когда уже доверяет Одри.",
+      "features": "Первый поцелуй возможен в 2×06, ветка закрепляется в 2×10. Существенную роль играют доверие и знакомство с Бруно. Для раннего улучшения нужно закончить серию дополнительных вопросов в 1×02.",
+      "tags": [
+        "slow",
+        "loyal",
+        "reliable"
+      ],
+      "sources": [
+        "astrea-cassiel-route",
+        "astrea-cassiel-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "mikael",
+    "storyId": "astreas-broken-heart",
+    "name": "Микаэль",
+    "subtitle": "Руководитель «Астреи»",
+    "tone": "lilac",
+    "sources": [
+      "astrea-mikael-route",
+      "astrea-mikael-bio"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-mikael-aabc4fec.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 188,
+        "sources": [
+          "astrea-mikael-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Козерог",
+        "sources": [
+          "astrea-mikael-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Руководитель «Астреи»",
+          "sources": [
+            "astrea-mikael-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-mikael-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-mikael-route"
+        ]
+      },
+      "traits": {
+        "value": "Сдержанный руководитель, следит за делами агентства и редко высказывает свои чувства.",
+        "sources": [
+          "astrea-mikael-route",
+          "astrea-mikael-bio"
+        ]
+      },
+      "interests": {
+        "value": "Хорошо танцует и уверенно ведёт партнёра.",
+        "sources": [
+          "astrea-mikael-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Близость с Одри развивается постепенно, на фоне служебной дистанции и его ответственности за агентство.",
+      "behavior": "Чаще берёт инициативу в делах. В личных разговорах открывается после того, как между ними складывается доверие.",
+      "features": "Первый поцелуй возможен в 2×08. Ветка закрепляется в 2×10, если не утрачена из-за выбора в сцене Малека. В первой серии нужно включить мужские линии. Улучшение при знакомстве зависит от всех трёх действий.",
+      "tags": [
+        "slow",
+        "reliable",
+        "complex"
+      ],
+      "sources": [
+        "astrea-mikael-route",
+        "astrea-mikael-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "raphael",
+    "storyId": "astreas-broken-heart",
+    "name": "Рафаил",
+    "subtitle": "Сотрудник «Астреи»",
+    "tone": "lilac",
+    "sources": [
+      "astrea-raphael-route",
+      "astrea-raphael-bio"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-raphael-56b99087.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 188,
+        "sources": [
+          "astrea-raphael-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Рак",
+        "sources": [
+          "astrea-raphael-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Сотрудник «Астреи»",
+          "sources": [
+            "astrea-raphael-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-raphael-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "astrea-raphael-route"
+        ]
+      },
+      "traits": {
+        "value": "Расположен к тихим разговорам и много времени уделяет музыке.",
+        "sources": [
+          "astrea-raphael-route",
+          "astrea-raphael-bio"
+        ]
+      },
+      "interests": {
+        "value": "Сам научился играть на нескольких инструментах, в том числе на скрипке и фортепиано.",
+        "sources": [
+          "astrea-raphael-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Одри и Рафаил сближаются через музыку и доверительные разговоры. Его дальнейшие решения зависят от того, готова ли она сохранить отношения.",
+      "behavior": "Рядом с Одри позволяет себе быть уязвимым, а привязанность проявляет в спокойных личных моментах.",
+      "features": "При выборе Рафаила в 2×10 может потребоваться дополнительное решение о сохранении отношений. На первом знакомстве улучшение появляется после трёх действий, связанных с его музыкой.",
+      "tags": [
+        "gentle",
+        "romantic",
+        "caring"
+      ],
+      "sources": [
+        "astrea-raphael-route",
+        "astrea-raphael-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "felonia",
+    "storyId": "astreas-broken-heart",
+    "name": "Фелония",
+    "subtitle": "Связная агентства в полиции",
+    "tone": "rose",
+    "sources": [
+      "astrea-felonia-route",
+      "astrea-felonia-bio",
+      "astrea-author-fel"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-felonia-a1b3f179.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 166,
+        "sources": [
+          "astrea-felonia-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Овен",
+        "sources": [
+          "astrea-felonia-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Связная агентства в полиции",
+          "sources": [
+            "astrea-felonia-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 2,
+        "sources": [
+          "astrea-felonia-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 4,
+        "sources": [
+          "astrea-felonia-route"
+        ]
+      },
+      "traits": {
+        "value": "Прямолинейна и привыкла решать проблемы самостоятельно. О семье говорит редко.",
+        "sources": [
+          "astrea-felonia-route",
+          "astrea-felonia-bio"
+        ]
+      },
+      "interests": {
+        "value": "Хранит награды и фотографии, связанные с работой в полиции.",
+        "sources": [
+          "astrea-felonia-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Одри завоёвывает доверие Фелонии, оставаясь рядом в трудных ситуациях.",
+      "behavior": "Фелония держится уверенно и позволяет Одри больше узнать о себе, когда чувствует, что может на неё положиться.",
+      "features": "Нужны включённые женские линии. Первый поцелуй возможен в 2×05, выбор фаворита происходит в 2×10. В сцене первого личного разговора улучшение зависит от комплексного выбора.",
+      "tags": [
+        "slow",
+        "loyal",
+        "complex"
+      ],
+      "sources": [
+        "astrea-felonia-route",
+        "astrea-felonia-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "malek",
+    "storyId": "astreas-broken-heart",
+    "name": "Малек Синнер",
+    "subtitle": "Профессор судебной психиатрии",
+    "tone": "plum",
+    "sources": [
+      "astrea-malek-route",
+      "astrea-malek-bio"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-astrea-s-broken-heart-malek-22aab759.webp",
+    "profile": {
+      "age": null,
+      "height": {
+        "value": 191,
+        "sources": [
+          "astrea-malek-bio"
+        ]
+      },
+      "birthday": null,
+      "zodiac": {
+        "value": "Водолей",
+        "sources": [
+          "astrea-malek-bio"
+        ]
+      },
+      "origin": null,
+      "facts": [
+        {
+          "value": "Профессор судебной психиатрии",
+          "sources": [
+            "astrea-malek-bio"
+          ]
+        }
+      ]
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 6,
+        "sources": [
+          "astrea-malek-bio"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 6,
+        "sources": [
+          "astrea-malek-route"
+        ]
+      },
+      "traits": {
+        "value": "Внимателен к слабостям собеседника и ценит возможность узнать чужую тайну.",
+        "sources": [
+          "astrea-malek-route",
+          "astrea-malek-bio"
+        ]
+      },
+      "interests": {
+        "value": "Интересуется редкими блюдами и использует чужие секреты как предмет обмена.",
+        "sources": [
+          "astrea-malek-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Роман развивается через встречи, в которых Одри пытается понять его мотивы и одновременно привыкает к мысли о сближении.",
+      "behavior": "Малек охотно провоцирует Одри на прямые ответы и проверяет, насколько далеко она готова зайти.",
+      "features": "Поворотная платная сцена наступает в 2×09. При выборе фаворита в 2×10 нужно открыть дополнительный список. При первом разговоре улучшение зависит от всех трёх вопросов, включая бесплатный вопрос о Рут.",
+      "tags": [
+        "passionate",
+        "conflict",
+        "complex"
+      ],
+      "sources": [
+        "astrea-malek-route",
+        "astrea-malek-bio"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "astrea-roster"
+  },
+  {
+    "id": "hs2-lucifer",
+    "storyId": "heavens-secret-2",
+    "name": "Люцифер",
+    "subtitle": "Демон",
+    "tone": "wine",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-lucifer-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-lucifer-5d7ca38c.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 6,
+        "sources": [
+          "hs2-lucifer-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Роман с Вики можно продолжить после первой части. Мужество и уязвимость проявляются в разговорах о семье и цене власти.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-lucifer-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hs2-dino",
+    "storyId": "heavens-secret-2",
+    "name": "Дино",
+    "subtitle": "Ангел",
+    "tone": "lilac",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-dino-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-dino-517c8127.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 7,
+        "sources": [
+          "hs2-dino-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Дино пытается заново найти общий язык с Вики после прихода Чумы. Ветка постепенно возвращает их к доверию.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "caring"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-dino-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hs2-mimi",
+    "storyId": "heavens-secret-2",
+    "name": "Мими",
+    "subtitle": "Демоница",
+    "tone": "rose",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-mimi-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-mimi-70c417ae.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "interests": {
+        "value": "Мечтает попробовать себя в актёрской профессии на Земле.",
+        "sources": [
+          "hs2-mimi-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 7,
+        "sources": [
+          "hs2-mimi-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Подруга Вики может остаться её близким человеком или стать её партнёршей. На ветке их сближает общая борьба против Всадников.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "loyal"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-mimi-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hs2-malbonte",
+    "storyId": "heavens-secret-2",
+    "name": "Мальбонте",
+    "subtitle": "Участник сопротивления Небес",
+    "tone": "plum",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-malbonte-route"
+    ],
+    "portrait": "https://club-romance.ru/wp-content/uploads/2023/01/malbonte.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 6,
+        "sources": [
+          "hs2-malbonte-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Вики приходится понимать планы Мальбонте через редкие разговоры наедине. Ветка строится на непростом доверии.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-malbonte-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-malbonte-portrait"
+  },
+  {
+    "id": "hs2-war",
+    "storyId": "heavens-secret-2",
+    "name": "Война",
+    "subtitle": "Всадник Апокалипсиса",
+    "tone": "wine",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-war-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-war-e2f59426.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 8,
+        "sources": [
+          "hs2-war-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Первоначальное общение с Войной становится личным, когда Вики замечает в нём интерес к чувствам, с которыми он редко сталкивается.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-war-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hs2-hunger",
+    "storyId": "heavens-secret-2",
+    "name": "Голод",
+    "subtitle": "Всадник Апокалипсиса",
+    "tone": "teal",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-hunger-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-hunger-a1d2252b.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 2,
+        "episode": 3,
+        "sources": [
+          "hs2-hunger-route"
+        ]
+      },
+      "interests": {
+        "value": "Интересуется настольными играми.",
+        "sources": [
+          "hs2-hunger-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 2,
+        "episode": 3,
+        "sources": [
+          "hs2-hunger-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Вики может спокойно разговаривать с Голодом, когда другие стараются держаться от него в стороне. Линия открывается позже других.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-hunger-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hs2-astaroth",
+    "storyId": "heavens-secret-2",
+    "name": "Астарот",
+    "subtitle": "Брат Кристофера",
+    "tone": "plum",
+    "sources": [
+      "heavens-2-roster",
+      "hs2-astaroth-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-2-astaroth-7c97a023.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 2,
+        "episode": 4,
+        "sources": [
+          "hs2-astaroth-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "В начале Астарот провоцирует Вики. В ответ на её интерес он постепенно позволяет ей увидеть, что для него важно.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "conflict"
+      ],
+      "sources": [
+        "heavens-2-roster",
+        "hs2-astaroth-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "heavens-2-roster"
+  },
+  {
+    "id": "hsr-cain",
+    "storyId": "heavens-secret-requiem",
+    "name": "Каин",
+    "subtitle": "Ангел в отряде Дмитрия",
+    "tone": "wine",
+    "sources": [
+      "requiem-roster",
+      "hsr-cain-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-cain-355c1cee.webp",
+    "profile": {
+      "age": {
+        "value": "Около 27 лет по человеческим меркам",
+        "sources": [
+          "hsr-cain-route"
+        ]
+      },
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "hsr-cain-route"
+        ]
+      },
+      "interests": {
+        "value": "Играет на фортепиано и органе.",
+        "sources": [
+          "hsr-cain-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "hsr-cain-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Каин помогает Лэйн с расследованием. Она постепенно замечает, что их связь глубже обычного знакомства.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-cain-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-dmitry",
+    "storyId": "heavens-secret-requiem",
+    "name": "Дмитрий",
+    "subtitle": "Командир отряда",
+    "tone": "plum",
+    "sources": [
+      "requiem-roster",
+      "hsr-dmitry-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-dmitry-fd17d4a9.webp",
+    "profile": {
+      "age": {
+        "value": 39,
+        "sources": [
+          "hsr-dmitry-route"
+        ]
+      },
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": {
+        "value": "Вырос в Сибири.",
+        "sources": [
+          "hsr-dmitry-route"
+        ]
+      }
+    },
+    "plot": {
+      "interests": {
+        "value": "Любит шахматы и шашки.",
+        "sources": [
+          "hsr-dmitry-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Лэйн сближается с командиром, когда за приказами и осторожностью начинают проступать доверие и забота.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "reliable"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-dmitry-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-greg",
+    "storyId": "heavens-secret-requiem",
+    "name": "Грег",
+    "subtitle": "Геолог",
+    "tone": "teal",
+    "sources": [
+      "requiem-roster",
+      "hsr-greg-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-greg-a1e38924.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "interests": {
+        "value": "Регулярно тренируется и умеет ремонтировать технику.",
+        "sources": [
+          "hsr-greg-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 3,
+        "sources": [
+          "hsr-greg-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Грег встречает Лэйн с теплотой и даёт ей возможность почувствовать себя частью отряда.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "caring"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-greg-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-anna",
+    "storyId": "heavens-secret-requiem",
+    "name": "Анна",
+    "subtitle": "Микробиолог",
+    "tone": "rose",
+    "sources": [
+      "requiem-roster",
+      "hsr-anna-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-anna-da30895c.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "interests": {
+        "value": "Увлекается одеждой, собрала гардероб для отряда в Роткове.",
+        "sources": [
+          "hsr-anna-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 2,
+        "episode": 2,
+        "sources": [
+          "hsr-anna-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Анна и Лэйн становятся ближе по мере совместной работы. Анна редко открывается сразу, даже когда хочет довериться.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-anna-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-yan",
+    "storyId": "heavens-secret-requiem",
+    "name": "Ян",
+    "subtitle": "Охотник на отродий",
+    "tone": "plum",
+    "sources": [
+      "requiem-roster",
+      "hsr-yan-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-yan-b1b13dab.webp",
+    "profile": {
+      "age": {
+        "value": 32,
+        "sources": [
+          "hsr-yan-route"
+        ]
+      },
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 2,
+        "episode": 1,
+        "sources": [
+          "hsr-yan-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 2,
+        "episode": 4,
+        "sources": [
+          "hsr-yan-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "После спасения из разлома Лэйн узнаёт больше о Яне. Его резкость постепенно уступает доверию в личных сценах.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "loyal"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-yan-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-boris",
+    "storyId": "heavens-secret-requiem",
+    "name": "Борис",
+    "subtitle": "Хозяин поместья в Роткове",
+    "tone": "lilac",
+    "sources": [
+      "requiem-roster",
+      "hsr-boris-route",
+      "requiem-boris-intro"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-requiem-boris-a7e04f96.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 4,
+        "sources": [
+          "requiem-boris-intro"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Борис проявляет внимание к Лэйн. Его сцены образуют отдельную короткую линию, которую можно совмещать с основной.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "complex"
+      ],
+      "sources": [
+        "requiem-roster",
+        "hsr-boris-route",
+        "requiem-boris-intro"
+      ]
+    },
+    "popularity": null,
+    "routeType": "limited",
+    "portraitSource": "requiem-roster"
+  },
+  {
+    "id": "hsr-abel",
+    "storyId": "heavens-secret-requiem",
+    "name": "Авель",
+    "subtitle": "Брат Каина",
+    "tone": "lilac",
+    "sources": [
+      "requiem-roster",
+      "requiem-abel"
+    ],
+    "portrait": "https://fanfics.me/images/fandoms_heroes/147215-1764261054.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 3,
+        "episode": 7,
+        "sources": [
+          "requiem-abel"
+        ]
+      }
+    },
+    "romance": {
+      "description": "На ветке Каина возможен отдельный поцелуй с Авелем. Этот выбор меняет дальнейшие романтические события с Каином.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "complex"
+      ],
+      "sources": [
+        "requiem-roster",
+        "requiem-abel"
+      ]
+    },
+    "popularity": null,
+    "routeType": "encounter",
+    "portraitSource": "requiem-abel-portrait"
+  },
+  {
+    "id": "dracula-vlad",
+    "storyId": "dracula",
+    "name": "Влад Дракула",
+    "subtitle": "Друг Лале и загадочный знакомый Лайи",
+    "tone": "wine",
+    "sources": [
+      "dracula-roster",
+      "dracula-vlad-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-vlad-vlad-dracula-9a6e35a2.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 2,
+        "episode": 4,
+        "sources": [
+          "dracula-vlad-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Лале и Влад сближаются в прошлом. В настоящем на их отношения влияют тайны Влада и воспоминания о первой встрече.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "loyal"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-vlad-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-leo",
+    "storyId": "dracula",
+    "name": "Лео Нолан / Аслан",
+    "subtitle": "Две жизни одного героя",
+    "tone": "teal",
+    "sources": [
+      "dracula-roster",
+      "dracula-leo-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-leo-nolan-aslan-388d2a99.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 2,
+        "sources": [
+          "dracula-leo-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Связь Аслана с Лале находит продолжение в отношениях Лео и Лайи. Выборы обеих эпох влияют на ветку.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "caring",
+        "loyal"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-leo-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-sandra",
+    "storyId": "dracula",
+    "name": "Сандра / Александра",
+    "subtitle": "Фаворитка Лайи",
+    "tone": "rose",
+    "sources": [
+      "dracula-roster",
+      "dracula-sandra-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-sandra-alexandra-5fe7e363.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 3,
+        "sources": [
+          "dracula-sandra-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Лайя может ответить на интерес Сандры. Связь между ними раскрывается как в современности, так и через сцены прошлого.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "romantic"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-sandra-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-noe",
+    "storyId": "dracula",
+    "name": "Ноэ Локид",
+    "subtitle": "Демон",
+    "tone": "plum",
+    "sources": [
+      "dracula-roster",
+      "dracula-noe-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-noe-noe-lokid-84e377f7.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 9,
+        "sources": [
+          "dracula-noe-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Лайя узнаёт Ноэ через его шутки и договорённости. Ветка постепенно даёт увидеть, как он относится к близким.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "complex",
+        "romantic"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-noe-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-mehmed",
+    "storyId": "dracula",
+    "name": "Мехмед",
+    "subtitle": "Османский шехзаде",
+    "tone": "wine",
+    "sources": [
+      "dracula-roster",
+      "dracula-mehmed-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-mehmed-cf5936f6.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 4,
+        "episode": 3,
+        "sources": [
+          "dracula-mehmed-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "История Лале и Мехмеда начинается с напряжённых отношений. Сближение возможно при выборах, которые позволяют пересмотреть их прошлое.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "conflict",
+        "complex"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-mehmed-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-hasan",
+    "storyId": "dracula",
+    "name": "Хасан / Эзель Сойдан",
+    "subtitle": "Две ипостаси фаворита",
+    "tone": "lilac",
+    "sources": [
+      "dracula-roster",
+      "dracula-hasan-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-hasan-ezel-soydan-044cb0a2.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "dracula-hasan-route"
+        ]
+      },
+      "interests": {
+        "value": "С детства занимается каллиграфией.",
+        "sources": [
+          "dracula-hasan-route"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "dracula-hasan-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Решения Лале в прошлом определяют, сможет ли Лайя в настоящем сблизиться с Эзелем.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "complex"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-hasan-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "dracula-septentrion",
+    "storyId": "dracula",
+    "name": "Септентрион",
+    "subtitle": "Советник",
+    "tone": "plum",
+    "sources": [
+      "dracula-roster",
+      "dracula-septentrion-route"
+    ],
+    "portrait": "https://novelschoice.com/covers/char-dracula-a-love-story-septentrion-a84445cd.webp",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "firstRomance": {
+        "season": 3,
+        "episode": 12,
+        "sources": [
+          "dracula-septentrion-route"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Ветка открывается поздно и связана с тайнами прошлого советника. При нужных выборах возможен отдельный финал.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "dracula-roster",
+        "dracula-septentrion-route"
+      ]
+    },
+    "popularity": null,
+    "routeType": "limited",
+    "portraitSource": "dracula-roster"
+  },
+  {
+    "id": "theo-john",
+    "storyId": "theodora",
+    "name": "Джон Робертс / Джулиан",
+    "subtitle": "Ветка через три сезона",
+    "tone": "lilac",
+    "sources": [
+      "theodora-roster",
+      "theodora-end",
+      "theo-julian-route"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/dzhonava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 2,
+        "sources": [
+          "theodora-1"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Теодора знакомится с доктором в Бельгии. Встречи под разными именами и в разных эпохах могут продолжить один роман.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end",
+        "theo-julian-route"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-lawrence",
+    "storyId": "theodora",
+    "name": "Лоуренс Баркли",
+    "subtitle": "Журналист · первый сезон",
+    "tone": "wine",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/lourensava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "theodora-1"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Работа сближает Теодору с Лоуренсом. Их совместная история начинается в Бельгии, а воспоминания о ней могут изменить финал.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "loyal"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-friedrich",
+    "storyId": "theodora",
+    "name": "Фридрих",
+    "subtitle": "Фаворит первого сезона",
+    "tone": "teal",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/fritsava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "В военной Бельгии Теодора может стать близка с Фридрихом. Отношения развиваются через заботу и совместно проведённое время.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "caring"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-yoke",
+    "storyId": "theodora",
+    "name": "Йоке",
+    "subtitle": "Фаворитка первого сезона",
+    "tone": "rose",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/jokeava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Теодора может ответить на чувства Йоке. Эта линия остаётся одной из возможных привязанностей героини из прошлого.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "loyal"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-antonio",
+    "storyId": "theodora",
+    "name": "Антонио",
+    "subtitle": "Фаворит второго сезона",
+    "tone": "teal",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/antokhaava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "В итальянской части истории Теодора может увлечься Антонио и вернуться к этой связи в финале.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "romantic"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-charlotte",
+    "storyId": "theodora",
+    "name": "Шарлотта",
+    "subtitle": "Фаворитка второго сезона",
+    "tone": "rose",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/sharlotava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "В Италии Теодора знакомится с Шарлоттой. Общение перерастает в роман, если Теодора решает снова открыть кому-то сердце.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "caring"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-blaine",
+    "storyId": "theodora",
+    "name": "Блейн",
+    "subtitle": "Фаворит второго сезона",
+    "tone": "plum",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/ktqfdf.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Теодора и Блейн знакомятся в Италии. Эта линия позволяет ей пережить новую близость после событий первого сезона.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "gentle"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-marcel",
+    "storyId": "theodora",
+    "name": "Марсель",
+    "subtitle": "Фаворит третьего сезона",
+    "tone": "wine",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/marselava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "В настоящем Теодора сближается с Марселем. Их совместное будущее зависит от того, доверилась ли она ему.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "caring"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-jamie",
+    "storyId": "theodora",
+    "name": "Джейми",
+    "subtitle": "Фаворитка третьего сезона",
+    "tone": "rose",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/dzhejmiava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "На ветке с Джейми Теодора может рассказать ей о прошлом. Готовность быть честной влияет на их отношения в финале.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "loyal"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "theo-darius",
+    "storyId": "theodora",
+    "name": "Дариус",
+    "subtitle": "Фаворит третьего сезона",
+    "tone": "plum",
+    "sources": [
+      "theodora-roster",
+      "theodora-end"
+    ],
+    "portrait": "https://romance-club.ru/images/story/teodora/dariusava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "В последнем сезоне Теодора может ответить на чувства Дариуса. Итог зависит от близости героев и решения о её будущем.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "theodora-roster",
+        "theodora-end"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "theodora-roster"
+  },
+  {
+    "id": "hunt-alexander",
+    "storyId": "chasing-you",
+    "name": "Александр",
+    "subtitle": "Фаворит Агаты",
+    "tone": "plum",
+    "sources": [
+      "hunt-roster",
+      "hunt-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/huntyou/avasanya.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Агата и Александр поддразнивают друг друга, пока расследование не заставляет их откровенно поговорить о чувствах.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "conflict",
+        "passionate"
+      ],
+      "sources": [
+        "hunt-roster",
+        "hunt-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-roster"
+  },
+  {
+    "id": "hunt-sam",
+    "storyId": "chasing-you",
+    "name": "Сэм",
+    "subtitle": "Фаворит Агаты",
+    "tone": "teal",
+    "sources": [
+      "hunt-roster",
+      "hunt-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/huntyou/avasem.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Отношения с Сэмом развиваются через совместное расследование, в котором Агате приходится научиться ему доверять.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "caring",
+        "reliable"
+      ],
+      "sources": [
+        "hunt-roster",
+        "hunt-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-roster"
+  },
+  {
+    "id": "hunt-rachel",
+    "storyId": "chasing-you",
+    "name": "Рэйчел",
+    "subtitle": "Фаворитка Агаты",
+    "tone": "rose",
+    "sources": [
+      "hunt-roster",
+      "hunt-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/huntyou/avarejch.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Шутки и разговоры Агаты с Рэйчел могут перерасти в роман. Рэйчел отзывается на внимание к её чувствам.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "romantic"
+      ],
+      "sources": [
+        "hunt-roster",
+        "hunt-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-roster"
+  },
+  {
+    "id": "hunt-ellia",
+    "storyId": "chasing-you",
+    "name": "Эллиа",
+    "subtitle": "Фаворит Агаты",
+    "tone": "wine",
+    "sources": [
+      "hunt-roster",
+      "hunt-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/huntyou/avaellia.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Сближение с Эллиа начинается позже, чем ветки первых фаворитов. Он может стать партнёром Агаты к финалу расследования.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "reliable"
+      ],
+      "sources": [
+        "hunt-roster",
+        "hunt-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-roster"
+  },
+  {
+    "id": "hunt-eva",
+    "storyId": "chasing-you",
+    "name": "Ева",
+    "subtitle": "Фаворитка Агаты",
+    "tone": "lilac",
+    "sources": [
+      "hunt-roster",
+      "hunt-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/huntyou/avaeva.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Агата может перейти от знакомства с Евой к отношениям. Финал зависит в том числе от исхода опасных событий в последней серии.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "romantic"
+      ],
+      "sources": [
+        "hunt-roster",
+        "hunt-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-roster"
+  },
+  {
+    "id": "hunt2-alexander",
+    "storyId": "chasing-you-2",
+    "name": "Александр",
+    "subtitle": "Герцог Кларенса",
+    "tone": "plum",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/aleksava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Агату и Александра сближает интерес к разгадкам. Разговоры часто идут в форме соревнования и шуток.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "conflict",
+        "passionate"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
+    "id": "hunt2-sam",
+    "storyId": "chasing-you-2",
+    "name": "Сэм",
+    "subtitle": "Фаворит Агаты",
+    "tone": "teal",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/semava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Связь Агаты и Сэма начинается во время расследования и становится серьёзней по мере роста доверия.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "reliable"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
+    "id": "hunt2-rachel",
+    "storyId": "chasing-you-2",
+    "name": "Рэйчел",
+    "subtitle": "Фаворитка Агаты",
+    "tone": "rose",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/rejchelava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Агата может выбрать Рэйчел в качестве спутницы. Для признания нужны достаточно близкие отношения.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "gentle",
+        "romantic"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
+    "id": "hunt2-ellia",
+    "storyId": "chasing-you-2",
+    "name": "Эллиа",
+    "subtitle": "Фаворит Агаты",
+    "tone": "wine",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/elliaava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Роман начинается с возможности провести вместе больше времени. Агата узнаёт его лучше по мере расследования.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "slow",
+        "reliable"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
+    "id": "hunt2-eva",
+    "storyId": "chasing-you-2",
+    "name": "Ева",
+    "subtitle": "Фаворитка Агаты",
+    "tone": "lilac",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/evavav.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "У Агаты есть возможность выбрать личную линию с Евой, пока они помогают раскрывать обстоятельства дела.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "romantic",
+        "slow"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
+    "id": "hunt2-ezra",
+    "storyId": "chasing-you-2",
+    "name": "Эзра",
+    "subtitle": "Фаворит Агаты",
+    "tone": "plum",
+    "sources": [
+      "hunt-2-roster",
+      "hunt2-ending"
+    ],
+    "portrait": "https://romance-club.ru/images/story/okhochtss2/ezraava.jpg",
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "plot": {},
+    "romance": {
+      "description": "Отношения с Эзрой развиваются рядом с опасной стороной расследования. Позиция Агаты и выбор довериться ему важны для ветки.",
+      "behavior": null,
+      "features": null,
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "hunt-2-roster",
+        "hunt2-ending"
+      ]
+    },
+    "popularity": null,
+    "portraitSource": "hunt-2-roster"
+  },
+  {
     "id": "lucifer",
     "storyId": "heavens-secret",
     "name": "Люцифер",
@@ -11,7 +2313,9 @@
     "plot": {
       "interests": {
         "value": "В анкете среди предпочтений отмечены победы, прямота и клубника.",
-        "sources": ["lucifer"]
+        "sources": [
+          "lucifer"
+        ]
       },
       "facts": [
         {
@@ -35,15 +2339,31 @@
         "lucifer"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-lucifer-296c83dc.webp",
     "profile": {
-      "age": { "value": "27 лет по человеческим меркам", "sources": ["lucifer"] },
-      "height": { "value": 185, "sources": ["lucifer"] },
+      "age": {
+        "value": "27 лет по человеческим меркам",
+        "sources": [
+          "lucifer"
+        ]
+      },
+      "height": {
+        "value": 185,
+        "sources": [
+          "lucifer"
+        ]
+      },
       "birthday": null,
-      "zodiac": { "value": "Овен", "sources": ["lucifer"] },
+      "zodiac": {
+        "value": "Овен",
+        "sources": [
+          "lucifer"
+        ]
+      },
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "dino",
@@ -70,7 +2390,9 @@
       },
       "interests": {
         "value": "Любит долгие полёты, ценит искренность и стремится развиваться.",
-        "sources": ["dino"]
+        "sources": [
+          "dino"
+        ]
       },
       "facts": [
         {
@@ -95,15 +2417,31 @@
         "heavens-ball"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-dino-62e7dccb.webp",
     "profile": {
-      "age": { "value": "26 лет по человеческим меркам", "sources": ["dino"] },
-      "height": { "value": 185, "sources": ["dino"] },
+      "age": {
+        "value": "26 лет по человеческим меркам",
+        "sources": [
+          "dino"
+        ]
+      },
+      "height": {
+        "value": 185,
+        "sources": [
+          "dino"
+        ]
+      },
       "birthday": null,
-      "zodiac": { "value": "Водолей", "sources": ["dino"] },
+      "zodiac": {
+        "value": "Водолей",
+        "sources": [
+          "dino"
+        ]
+      },
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "mimi",
@@ -116,7 +2454,13 @@
       "heavens-party"
     ],
     "plot": {
-      "firstRomance": { "season": 1, "episode": 3, "sources": ["heavens-mimi"] },
+      "firstRomance": {
+        "season": 1,
+        "episode": 3,
+        "sources": [
+          "heavens-mimi"
+        ]
+      },
       "facts": [
         {
           "value": "На вечеринке в заброшенном поезде Вики может обозначить, что чувствует к Мими.",
@@ -138,7 +2482,7 @@
         "heavens-party"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-mimi-650255d2.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -146,7 +2490,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "andy",
@@ -158,9 +2503,26 @@
       "andy"
     ],
     "plot": {
-      "appearance": { "season": 1, "episode": 1, "sources": ["heavens"] },
-      "firstRomance": { "season": 1, "episode": 6, "sources": ["andy"] },
-      "interests": { "value": "Увлекается полётами и любит риск.", "sources": ["andy"] }
+      "appearance": {
+        "season": 1,
+        "episode": 1,
+        "sources": [
+          "heavens"
+        ]
+      },
+      "firstRomance": {
+        "season": 1,
+        "episode": 6,
+        "sources": [
+          "andy"
+        ]
+      },
+      "interests": {
+        "value": "Увлекается полётами и любит риск.",
+        "sources": [
+          "andy"
+        ]
+      }
     },
     "romance": {
       "description": "Энди и Вики находятся в схожем положении среди ангелов и демонов.",
@@ -174,15 +2536,31 @@
         "andy"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-andy-78551036.webp",
     "profile": {
-      "age": { "value": "24 года по человеческим меркам", "sources": ["andy"] },
-      "height": { "value": 180, "sources": ["andy"] },
+      "age": {
+        "value": "24 года по человеческим меркам",
+        "sources": [
+          "andy"
+        ]
+      },
+      "height": {
+        "value": 180,
+        "sources": [
+          "andy"
+        ]
+      },
       "birthday": null,
-      "zodiac": { "value": "Рыбы", "sources": ["andy"] },
+      "zodiac": {
+        "value": "Рыбы",
+        "sources": [
+          "andy"
+        ]
+      },
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "loy",
@@ -217,7 +2595,7 @@
         "loy"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-loy-9b81ae47.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -225,7 +2603,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "malbonte",
@@ -248,7 +2627,7 @@
         "heavens-final"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-heaven-s-secret-malbonte-695077ed.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -256,7 +2635,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "heavens-roster"
   },
   {
     "id": "kazu",
@@ -299,7 +2679,7 @@
         "willow-kazu"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-legend-of-the-willow-kazu-a7c915a2.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -307,7 +2687,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "willow-roster"
   },
   {
     "id": "masamune",
@@ -351,7 +2732,7 @@
         "masamune"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-legend-of-the-willow-masamune-arai-ea9e06cd.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -359,7 +2740,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "willow-roster"
   },
   {
     "id": "takao",
@@ -401,7 +2783,7 @@
         "willow-separation"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-legend-of-the-willow-takao-489a581b.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -409,7 +2791,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "willow-roster"
   },
   {
     "id": "shino-odori",
@@ -450,7 +2833,7 @@
         "willow-sino"
       ]
     },
-    "portrait": null,
+    "portrait": "https://novelschoice.com/covers/char-legend-of-the-willow-shino-odori-17155ea6.webp",
     "profile": {
       "age": null,
       "height": null,
@@ -458,7 +2841,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "willow-roster"
   },
   {
     "id": "liam",
@@ -489,7 +2873,7 @@
         "liam"
       ]
     },
-    "portrait": null,
+    "portrait": "https://romance-club.ru/images/story/arcanum/liam.jpg",
     "profile": {
       "age": null,
       "height": null,
@@ -497,7 +2881,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "arcanum"
   },
   {
     "id": "rob",
@@ -528,7 +2913,7 @@
         "rob"
       ]
     },
-    "portrait": null,
+    "portrait": "https://romance-club.ru/images/story/arcanum/robert.jpg",
     "profile": {
       "age": null,
       "height": null,
@@ -536,7 +2921,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "arcanum"
   },
   {
     "id": "bert",
@@ -568,7 +2954,7 @@
         "arcanum-final"
       ]
     },
-    "portrait": null,
+    "portrait": "https://romance-club.ru/images/story/arcanum/bertava.jpg",
     "profile": {
       "age": null,
       "height": null,
@@ -576,7 +2962,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "arcanum"
   },
   {
     "id": "mary",
@@ -600,7 +2987,7 @@
         "mary"
       ]
     },
-    "portrait": null,
+    "portrait": "https://romance-club.ru/images/story/arcanum/meriava.jpg",
     "profile": {
       "age": null,
       "height": null,
@@ -608,7 +2995,8 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "arcanum"
   },
   {
     "id": "damon",
@@ -631,7 +3019,7 @@
         "arcanum-final"
       ]
     },
-    "portrait": null,
+    "portrait": "https://romance-club.ru/images/story/arcanum/dejmonava.jpg",
     "profile": {
       "age": null,
       "height": null,
@@ -639,6 +3027,7 @@
       "zodiac": null,
       "origin": null
     },
-    "popularity": null
+    "popularity": null,
+    "portraitSource": "arcanum"
   }
 ]

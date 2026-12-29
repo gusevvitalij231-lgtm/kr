@@ -5,6 +5,10 @@ const navigation = document.querySelector(".navigation");
 const unknown = "Нет данных";
 const sourceTypes = { fan: "Фанатский гайд", official: "Официальный источник", game: "Материал игры", poll: "Опрос" };
 const sceneStatuses = { sourced: "По источнику", unchecked: "Требует проверки", demo: "Тестовая запись" };
+const routeTypes = { limited: "Особая ветка", encounter: "Отдельный эпизод" };
+const sceneMarks = { watched: "Просмотрено", bought: "Куплено" };
+const markPrefix = "romance-club:scene:";
+const sessionMarks = new Map();
 const profileFields = [
   ["age", "Возраст", value => typeof value === "number" ? `${value} г.` : value],
   ["height", "Рост", value => `${value} см`],
@@ -71,7 +75,7 @@ function episode(item) {
 function art(story, className = "") {
   const image = safeUrl(story.cover);
   return `<div class="art theme-${h(story.theme)} ${className}" aria-hidden="true">
-    <span class="art-fallback">✧</span>${image ? `<img src="${image}" alt="" decoding="async">` : ""}
+    <span class="art-fallback">✧</span>${image ? `<img src="${image}" alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer">` : ""}
   </div>`;
 }
 
@@ -80,7 +84,7 @@ function portrait(character, className = "") {
   const monogram = [...character.name][0].toLocaleUpperCase("ru");
   return `<div class="portrait tone-${h(character.tone)} ${className}">
     <span class="portrait-monogram" aria-hidden="true">${h(monogram)}</span>
-    ${image ? `<img src="${image}" alt="Портрет — ${h(character.name)}" decoding="async">` : ""}
+    ${image ? `<img src="${image}" alt="Портрет — ${h(character.name)}" decoding="async" loading="lazy" referrerpolicy="no-referrer">` : ""}
   </div>`;
 }
 
@@ -159,11 +163,12 @@ function homePage() {
 }
 
 function characterCard(character) {
+  const routeType = routeTypes[character.routeType];
   return `<article class="character-card">
     <a href="${characterHref(character.id)}">
       ${portrait(character, "card-portrait")}
       <div class="character-body">
-        <div><h3>${h(character.name)}</h3><p>${h(character.subtitle)}</p></div>
+        <div><h3>${h(character.name)}</h3><p>${h(character.subtitle)}</p>${routeType ? `<p class="route-label">${routeType}</p>` : ""}</div>
         <span class="circle-arrow" aria-hidden="true">↗</span>
       </div>
     </a>
@@ -178,7 +183,7 @@ function storyPage(story) {
         <p class="eyebrow">${h(story.genre)} <span aria-hidden="true">·</span> ${seasonCount(story.seasons)}</p>
         <h1>${h(story.title)}</h1>
         <p class="lead">${h(story.description)}</p>
-        ${citations(story.sources)}
+        ${citations([...story.sources ?? [], story.coverSource].filter(Boolean))}
       </div>
       ${art(story, "detail-art")}
     </section>
@@ -205,11 +210,50 @@ function profileRomance(romance = {}) {
     ["Поведение в отношениях", romance.behavior],
     ["Особенности ветки", romance.features]
   ];
-  return `<dl class="fact-grid romance-details">${details.map(([label, value]) => `<div><dt>${label}</dt><dd>${value ? h(value) : `<span class="unknown">${unknown}</span>`}</dd></div>`).join("")}</dl>
+  return `<p class="muted note">Описание ветки и поведения — редакционная интерпретация по источникам.</p>
+    <dl class="fact-grid romance-details">${details.map(([label, value]) => `<div><dt>${label}</dt><dd>${value ? h(value) : `<span class="unknown">${unknown}</span>`}</dd></div>`).join("")}</dl>
     ${citations(romance.sources)}
     <h3 class="subheading">Теги ветки</h3>
     <p class="muted note">Субъективные характеристики романтической линии.</p>
     ${tags(romance.tags)}`;
+}
+
+function markKey(sceneId, mark) {
+  return `${markPrefix}${sceneId}:${mark}`;
+}
+
+function readSceneMark(sceneId, mark) {
+  const key = markKey(sceneId, mark);
+  if (sessionMarks.has(key)) return sessionMarks.get(key);
+  try {
+    return localStorage.getItem(key) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function writeSceneMark(sceneId, mark, checked) {
+  const key = markKey(sceneId, mark);
+  try {
+    if (checked) localStorage.setItem(key, "1");
+    else localStorage.removeItem(key);
+    sessionMarks.delete(key);
+    return true;
+  } catch {
+    sessionMarks.set(key, checked);
+    return false;
+  }
+}
+
+function updateMarkSummary() {
+  const summary = main.querySelector("#scene-mark-summary");
+  if (!summary) return;
+  const inputs = [...main.querySelectorAll("input[data-scene-mark]")];
+  const counts = Object.entries(sceneMarks).map(([mark, label]) => {
+    const group = inputs.filter(input => input.dataset.sceneMark === mark);
+    return `${label} ${group.filter(input => input.checked).length} из ${group.length}`;
+  });
+  summary.textContent = counts.join(" · ");
 }
 
 function sceneTimeline(character) {
@@ -220,6 +264,8 @@ function sceneTimeline(character) {
     : "Подборка известных сцен. Полнота списка ещё не проверена.";
   if (!scenes.length) return '<p class="muted">Алмазные сцены ещё не занесены в энциклопедию.</p>';
   return `<p class="muted">${statusText}</p>${citations(coverage?.sources)}
+    <p id="scene-mark-summary" class="scene-mark-summary" role="status"></p>
+    <p id="scene-mark-feedback" class="muted note" role="status" hidden></p>
     <ol class="timeline">${scenes.map(scene => `<li>
       <span class="timeline-dot" aria-hidden="true"></span>
       <div class="scene-card">
@@ -232,6 +278,13 @@ function sceneTimeline(character) {
         ${scene.consequences ? `<p><strong>Последствия.</strong> ${h(scene.consequences)}</p>` : ""}
         <div class="scene-source"><span class="verification ${scene.status === "sourced" ? "" : "pending"}">${h(sceneStatuses[scene.status] ?? sceneStatuses.unchecked)}</span>
         ${citations(scene.sources)}</div>
+        <fieldset class="scene-marks">
+          <legend class="sr-only">Отметки сцены «${h(scene.title)}»</legend>
+          ${Object.entries(sceneMarks).map(([mark, label]) => `<label>
+            <input type="checkbox" data-scene-id="${h(scene.id)}" data-scene-mark="${mark}"${readSceneMark(scene.id, mark) ? " checked" : ""}>
+            ${label}
+          </label>`).join("")}
+        </fieldset>
       </div>
     </li>`).join("")}</ol>`;
 }
@@ -251,8 +304,8 @@ function profilePage(character) {
       <div class="profile-intro">
         <p class="eyebrow">${h(story.title)}</p>
         <h1>${h(character.name)}</h1>
-        <p class="lead">${h(character.subtitle)}</p>
-        ${citations(character.sources)}
+        <p class="lead">${h(character.subtitle)}${routeTypes[character.routeType] ? ` · ${routeTypes[character.routeType]}` : ""}</p>
+        ${citations([...character.sources ?? [], character.portraitSource].filter(Boolean))}
         <a class="button button-primary" href="${compareHref(character.id)}">${icon("⇄")} Добавить к сравнению</a>
       </div>
     </section>
@@ -275,6 +328,7 @@ function profilePage(character) {
         <section id="popularity" class="panel" tabindex="-1"><h2>Популярность</h2>${profilePopularity(character.popularity)}</section>
       </div>
     </div>`;
+  updateMarkSummary();
 }
 
 function selectOptions(selected) {
@@ -303,7 +357,7 @@ function comparedScenes(character) {
 
 function comparisonTable(left, right) {
   const rows = [
-    ...profileFields.slice(0, 2).map(([field, label, format]) => [label, character => fact(character.profile?.[field], format)]),
+    ...profileFields.map(([field, label, format]) => [label, character => fact(character.profile?.[field], format)]),
     ["Особенности характера", character => fact(character.plot?.traits)],
     ["Теги ветки", character => tags(character.romance?.tags)],
     ["Поведение в отношениях", character => h(character.romance?.behavior ?? unknown)],
@@ -409,6 +463,26 @@ main.addEventListener("click", event => {
     section.focus({ preventScroll: true });
     section.scrollIntoView({ behavior: reducedMotion ? "instant" : "smooth" });
   }
+});
+
+main.addEventListener("change", event => {
+  const input = event.target;
+  if (!(input instanceof HTMLInputElement) || !input.matches("[data-scene-mark]")) return;
+  const saved = writeSceneMark(input.dataset.sceneId, input.dataset.sceneMark, input.checked);
+  const feedback = main.querySelector("#scene-mark-feedback");
+  if (!saved) {
+    feedback.textContent = "Хранилище браузера недоступно. Отметка сохранена до перезагрузки.";
+    feedback.hidden = false;
+  }
+  updateMarkSummary();
+});
+
+window.addEventListener("storage", event => {
+  if (event.key !== null && !event.key.startsWith(markPrefix)) return;
+  for (const input of main.querySelectorAll("input[data-scene-mark]")) {
+    input.checked = readSceneMark(input.dataset.sceneId, input.dataset.sceneMark);
+  }
+  updateMarkSummary();
 });
 
 try {

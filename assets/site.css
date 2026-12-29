@@ -133,6 +133,8 @@ h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .card-portrait { aspect-ratio: 1.23; border-radius: 15px 15px 0 0; }
 .character-body { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 9px; padding: 14px; }
 .character-body p { margin-top: 4px; color: var(--muted); font-size: .79rem; }
+.character-body .route-label { color: var(--accent); font-weight: 680; }
+.card-portrait img, .profile-portrait img { object-position: center 29%; }
 .character-body h3 { font-size: clamp(1.15rem, 2.5vw, 1.55rem); }
 
 .profile-hero { display: flex; gap: clamp(18px, 5vw, 50px); align-items: center; border: 1px solid var(--line); border-radius: 18px; padding: 24px; background: var(--surface); }
@@ -171,6 +173,11 @@ h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .scene-source .citations { margin: 0; }
 .verification { font-size: .72rem; font-weight: 750; color: #36534d; }
 .verification.pending { color: #854326; }
+.scene-mark-summary { margin-top: 10px; color: var(--dark-accent); font-size: .87rem; font-weight: 670; }
+.scene-marks { display: flex; flex-wrap: wrap; gap: 5px 10px; min-width: 0; border: 0; border-top: 1px solid var(--line); margin: 11px 0 0; padding: 6px 0 0; }
+.scene-marks label { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 6px; border-radius: 6px; font-size: .84rem; cursor: pointer; }
+.scene-marks label:has(input:checked) { background: var(--rose); color: var(--dark-accent); }
+.scene-marks input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
 
 .compare-heading { margin-bottom: 24px; }
 .compare-selectors { display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr); gap: 13px; align-items: start; }
