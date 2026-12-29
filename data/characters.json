@@ -576,12 +576,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 6,
         "sources": [
           "hs2-lucifer-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -619,12 +620,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 7,
         "sources": [
           "hs2-dino-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -668,12 +670,13 @@
           "hs2-mimi-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 7,
         "sources": [
           "hs2-mimi-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -711,12 +714,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 6,
         "sources": [
           "hs2-malbonte-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -754,12 +758,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 8,
         "sources": [
           "hs2-war-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -810,12 +815,13 @@
           "hs2-hunger-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 2,
         "episode": 3,
         "sources": [
           "hs2-hunger-route"
-        ]
+        ],
+        "label": "Ранний выбор ветки"
       }
     },
     "romance": {
@@ -853,12 +859,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 2,
         "episode": 4,
         "sources": [
           "hs2-astaroth-route"
-        ]
+        ],
+        "label": "Подтверждённое сближение"
       }
     },
     "romance": {
@@ -914,12 +921,13 @@
           "hsr-cain-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 1,
         "sources": [
           "hsr-cain-route"
-        ]
+        ],
+        "label": "Ранний выбор ветки"
       }
     },
     "romance": {
@@ -1015,12 +1023,13 @@
           "hsr-greg-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 3,
         "sources": [
           "hsr-greg-route"
-        ]
+        ],
+        "label": "Подтверждённое сближение"
       }
     },
     "romance": {
@@ -1064,12 +1073,13 @@
           "hsr-anna-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 2,
         "episode": 2,
         "sources": [
           "hsr-anna-route"
-        ]
+        ],
+        "label": "Подтверждённое сближение"
       }
     },
     "romance": {
@@ -1119,12 +1129,13 @@
           "hsr-yan-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 2,
         "episode": 4,
         "sources": [
           "hsr-yan-route"
-        ]
+        ],
+        "label": "Подтверждённое сближение"
       }
     },
     "romance": {
@@ -1251,12 +1262,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 2,
         "episode": 4,
         "sources": [
           "dracula-vlad-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -1294,12 +1306,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 2,
         "sources": [
           "dracula-leo-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -1337,12 +1350,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 3,
         "sources": [
           "dracula-sandra-route"
-        ]
+        ],
+        "label": "Подтверждённое сближение"
       }
     },
     "romance": {
@@ -1380,12 +1394,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 9,
         "sources": [
           "dracula-noe-route"
-        ]
+        ],
+        "label": "Ранний выбор ветки"
       }
     },
     "romance": {
@@ -1423,12 +1438,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 4,
         "episode": 3,
         "sources": [
           "dracula-mehmed-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -1480,12 +1496,13 @@
           "dracula-hasan-route"
         ]
       },
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 1,
         "episode": 1,
         "sources": [
           "dracula-hasan-route"
-        ]
+        ],
+        "label": "Первый поцелуй"
       }
     },
     "romance": {
@@ -1523,12 +1540,13 @@
       "origin": null
     },
     "plot": {
-      "firstRomance": {
+      "romanceMilestone": {
         "season": 3,
         "episode": 12,
         "sources": [
           "dracula-septentrion-route"
-        ]
+        ],
+        "label": "Начало романа по гайду"
       }
     },
     "romance": {

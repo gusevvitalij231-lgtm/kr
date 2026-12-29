@@ -198,6 +198,7 @@ function profilePlot(plot = {}) {
   return `<dl class="fact-grid">
       <div><dt>Первое появление</dt><dd>${episode(plot.appearance)}</dd></div>
       <div><dt>Первое романтическое взаимодействие</dt><dd>${episode(plot.firstRomance)}</dd></div>
+      ${plot.romanceMilestone ? `<div><dt>${h(plot.romanceMilestone.label)}</dt><dd>${episode(plot.romanceMilestone)}</dd></div>` : ""}
       <div><dt>Особенности характера</dt><dd>${fact(plot.traits)}</dd></div>
       <div><dt>Интересы и предпочтения</dt><dd>${fact(plot.interests)}</dd></div>
     </dl>

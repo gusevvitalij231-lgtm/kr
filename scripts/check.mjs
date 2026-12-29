@@ -90,7 +90,8 @@ for (const character of characters) {
   for (const field of ["birthday", "zodiac", "origin"]) checkFact(profile[field], `${id}.${field}`);
   for (const field of ["traits", "interests"]) checkFact(plot[field], `${id}.${field}`);
   for (const item of [...(profile.facts ?? []), ...(plot.facts ?? [])]) checkFact(item, `${id}.facts`);
-  for (const item of [plot.appearance, plot.firstRomance].filter(Boolean)) {
+  if (plot.romanceMilestone) assert(definedText(plot.romanceMilestone.label), `${id}: нужна подпись события`);
+  for (const item of [plot.appearance, plot.firstRomance, plot.romanceMilestone].filter(Boolean)) {
     assert(positiveInt(item.season) && item.season <= story.seasons && positiveInt(item.episode), `${id}: некорректный номер серии`);
     checkSources(item.sources, id, true);
   }
