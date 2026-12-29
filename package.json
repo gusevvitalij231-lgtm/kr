@@ -1,0 +1,11 @@
+{
+  "name": "romance-club-favorites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node --check assets/app.js && node scripts/check.mjs"
+  }
+}

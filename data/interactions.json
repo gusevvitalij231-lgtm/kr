@@ -1,0 +1,337 @@
+{
+  "coverage": {},
+  "scenes": [
+    {
+      "id": "lucifer-3-6",
+      "characterId": "lucifer",
+      "season": 3,
+      "episode": 6,
+      "order": 1,
+      "title": "Разговор наедине в ущелье",
+      "diamonds": 33,
+      "conditions": "Люцифер догоняет Вики, когда она выходит подышать воздухом.",
+      "consequences": "Открывается романтическая сцена, отношения становятся ближе.",
+      "status": "sourced",
+      "sources": [
+        "lucifer"
+      ]
+    },
+    {
+      "id": "lucifer-2-1",
+      "characterId": "lucifer",
+      "season": 2,
+      "episode": 1,
+      "order": 1,
+      "title": "Поцелуй после извинения",
+      "diamonds": 33,
+      "conditions": "Вики соглашается выслушать Люцифера.",
+      "consequences": "Открывается романтическая сцена, отношения улучшаются.",
+      "status": "sourced",
+      "sources": [
+        "lucifer"
+      ]
+    },
+    {
+      "id": "lucifer-2-8",
+      "characterId": "lucifer",
+      "season": 2,
+      "episode": 8,
+      "order": 1,
+      "title": "Встреча в башне",
+      "diamonds": 30,
+      "conditions": null,
+      "consequences": "Открывается романтическая сцена, отношения улучшаются.",
+      "status": "sourced",
+      "sources": [
+        "lucifer"
+      ]
+    },
+    {
+      "id": "dino-1-4",
+      "characterId": "dino",
+      "season": 1,
+      "episode": 4,
+      "order": 1,
+      "title": "Поцелуй с Дино",
+      "diamonds": 31,
+      "conditions": null,
+      "consequences": "Вики целует Дино.",
+      "status": "sourced",
+      "sources": [
+        "dino"
+      ]
+    },
+    {
+      "id": "dino-1-10",
+      "characterId": "dino",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Поцелуй на балконе",
+      "diamonds": 17,
+      "conditions": "Дино приглашает Вики поговорить наедине, если у них достаточно близкие отношения.",
+      "consequences": "Отношения с Дино улучшаются.",
+      "status": "sourced",
+      "sources": [
+        "heavens-ball"
+      ]
+    },
+    {
+      "id": "mimi-1-3-desire",
+      "characterId": "mimi",
+      "season": 1,
+      "episode": 3,
+      "order": 1,
+      "title": "Признаться Мими в симпатии",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": "Улучшает отношения с Мими.",
+      "status": "sourced",
+      "sources": [
+        "heavens-mimi"
+      ]
+    },
+    {
+      "id": "mimi-1-3-kiss",
+      "characterId": "mimi",
+      "season": 1,
+      "episode": 3,
+      "order": 2,
+      "title": "Поцеловать Мими",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": "Улучшает отношения с Мими.",
+      "status": "sourced",
+      "sources": [
+        "heavens-mimi"
+      ]
+    },
+    {
+      "id": "mimi-1-10",
+      "characterId": "mimi",
+      "season": 1,
+      "episode": 10,
+      "order": 1,
+      "title": "Сказать Мими, с кем Вики хочет быть",
+      "diamonds": 17,
+      "conditions": "Доступно при близких отношениях с Мими.",
+      "consequences": "Сближает Вики с Мими и ухудшает отношения с Энди.",
+      "status": "sourced",
+      "sources": [
+        "heavens-mimi-ball"
+      ]
+    },
+    {
+      "id": "andy-1-6",
+      "characterId": "andy",
+      "season": 1,
+      "episode": 6,
+      "order": 1,
+      "title": "Поцелуй с Энди",
+      "diamonds": 17,
+      "conditions": null,
+      "consequences": "Вики и Энди сближаются.",
+      "status": "sourced",
+      "sources": [
+        "andy"
+      ]
+    },
+    {
+      "id": "andy-1-7",
+      "characterId": "andy",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Ответить на чувства Энди",
+      "diamonds": 26,
+      "conditions": "Сначала нужно ответить на его поцелуй.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "andy"
+      ]
+    },
+    {
+      "id": "loy-3-9",
+      "characterId": "loy",
+      "season": 3,
+      "episode": 9,
+      "order": 1,
+      "title": "Провести ночь с Лоем",
+      "diamonds": 29,
+      "conditions": "У Вики близкие отношения с Лоем, и она выбирает его своим фаворитом.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "loy-route"
+      ]
+    },
+    {
+      "id": "malbonte-3-10",
+      "characterId": "malbonte",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Попросить Мальбонте остаться",
+      "diamonds": 32,
+      "conditions": "Вики принимает сторону Мальбонте и сохраняет с ним высокую связь.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "malbonte"
+      ]
+    },
+    {
+      "id": "kazu-1-7",
+      "characterId": "kazu",
+      "season": 1,
+      "episode": 7,
+      "order": 1,
+      "title": "Поцелуй при прощании",
+      "diamonds": 20,
+      "conditions": null,
+      "consequences": "Мэй целует Кадзу перед расставанием.",
+      "status": "sourced",
+      "sources": [
+        "willow-kazu"
+      ]
+    },
+    {
+      "id": "masamune-3-1",
+      "characterId": "masamune",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Вечер наедине с Масамунэ",
+      "diamonds": 104,
+      "conditions": "Доступно по ветке с Масамунэ.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "willow-separation"
+      ]
+    },
+    {
+      "id": "takao-3-1",
+      "characterId": "takao",
+      "season": 3,
+      "episode": 1,
+      "order": 1,
+      "title": "Поцелуй после разговора об уроках",
+      "diamonds": 27,
+      "conditions": "Нужны близкие отношения с Такао и отсутствие веток Кадзу и Масамунэ.",
+      "consequences": "Открывает ветку Такао и закрывает выход на ветку Сино-Одори.",
+      "status": "sourced",
+      "sources": [
+        "willow-separation"
+      ]
+    },
+    {
+      "id": "shino-3-8",
+      "characterId": "shino-odori",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Прикоснуться к волосам Сино-Одори",
+      "diamonds": 30,
+      "conditions": "В предыдущих сериях нужно было сохранять возможность романа с Сино-Одори.",
+      "consequences": "Мэй и Сино-Одори сближаются.",
+      "status": "sourced",
+      "sources": [
+        "willow-sino",
+        "willow"
+      ]
+    },
+    {
+      "id": "liam-2-7",
+      "characterId": "liam",
+      "season": 2,
+      "episode": 7,
+      "order": 1,
+      "title": "Остаться у Лиама на ночь",
+      "diamonds": 96,
+      "conditions": "Требуются близкие отношения с Лиамом.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "liam"
+      ]
+    },
+    {
+      "id": "rob-3-7",
+      "characterId": "rob",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Дождаться Роба",
+      "diamonds": 26,
+      "conditions": "Доступно по ветке с Робом.",
+      "consequences": "Селена и Роб становятся ближе.",
+      "status": "sourced",
+      "sources": [
+        "arcanum-heart"
+      ]
+    },
+    {
+      "id": "bert-3-4",
+      "characterId": "bert",
+      "season": 3,
+      "episode": 4,
+      "order": 1,
+      "title": "Попросить Берта остаться",
+      "diamonds": 99,
+      "conditions": "Доступно по ветке с Бертом.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "arcanum-bert-night"
+      ]
+    },
+    {
+      "id": "bert-3-7",
+      "characterId": "bert",
+      "season": 3,
+      "episode": 7,
+      "order": 1,
+      "title": "Дождаться Берта",
+      "diamonds": 26,
+      "conditions": "Доступно по ветке с Бертом.",
+      "consequences": "Селена и Берт становятся ближе.",
+      "status": "sourced",
+      "sources": [
+        "arcanum-heart"
+      ]
+    },
+    {
+      "id": "mary-3-10",
+      "characterId": "mary",
+      "season": 3,
+      "episode": 10,
+      "order": 1,
+      "title": "Вспомнить момент с Мэри",
+      "diamonds": 50,
+      "conditions": null,
+      "consequences": "Селена сохраняет память о Мэри и связывает её с браслетом.",
+      "status": "sourced",
+      "sources": [
+        "mary"
+      ]
+    },
+    {
+      "id": "damon-3-8",
+      "characterId": "damon",
+      "season": 3,
+      "episode": 8,
+      "order": 1,
+      "title": "Поцеловать Деймона",
+      "diamonds": 95,
+      "conditions": "Доступно по ветке с Деймоном.",
+      "consequences": "Открывается романтическая сцена.",
+      "status": "sourced",
+      "sources": [
+        "arcanum-forest",
+        "arcanum-final"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+[
+  {
+    "id": "lucifer",
+    "storyId": "heavens-secret",
+    "name": "Люцифер",
+    "subtitle": "Демон",
+    "tone": "wine",
+    "sources": [
+      "lucifer"
+    ],
+    "plot": {
+      "interests": {
+        "value": "В анкете среди предпочтений отмечены победы, прямота и клубника.",
+        "sources": ["lucifer"]
+      },
+      "facts": [
+        {
+          "value": "Сын Сатаны.",
+          "sources": [
+            "lucifer"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "Вики и Люцифер сближаются на фоне школьного соперничества и запретов Небес.",
+      "behavior": "Их разговоры часто начинаются с вызова. В редкие спокойные моменты он позволяет Вики подойти ближе.",
+      "features": "От перепалок и недоверия — к моментам, когда оба готовы быть уязвимыми.",
+      "tags": [
+        "passionate",
+        "conflict",
+        "complex"
+      ],
+      "sources": [
+        "lucifer"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": { "value": "27 лет по человеческим меркам", "sources": ["lucifer"] },
+      "height": { "value": 185, "sources": ["lucifer"] },
+      "birthday": null,
+      "zodiac": { "value": "Овен", "sources": ["lucifer"] },
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "dino",
+    "storyId": "heavens-secret",
+    "name": "Дино",
+    "subtitle": "Ангел",
+    "tone": "lilac",
+    "sources": [
+      "dino"
+    ],
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 2,
+        "sources": [
+          "heavens"
+        ]
+      },
+      "traits": {
+        "value": "Внимательный, отзывчивый и принципиальный.",
+        "sources": [
+          "dino"
+        ]
+      },
+      "interests": {
+        "value": "Любит долгие полёты, ценит искренность и стремится развиваться.",
+        "sources": ["dino"]
+      },
+      "facts": [
+        {
+          "value": "Дино — сын Фенцио.",
+          "sources": [
+            "dino"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "Сближение с Вики строится на доверии, которое приходится защищать в школе.",
+      "behavior": "Дино проявляет заботу и готов выслушать Вики.",
+      "features": "Одна из заметных сцен первого сезона — разговор на балконе во время бала.",
+      "tags": [
+        "gentle",
+        "caring",
+        "reliable"
+      ],
+      "sources": [
+        "dino",
+        "heavens-ball"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": { "value": "26 лет по человеческим меркам", "sources": ["dino"] },
+      "height": { "value": 185, "sources": ["dino"] },
+      "birthday": null,
+      "zodiac": { "value": "Водолей", "sources": ["dino"] },
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "mimi",
+    "storyId": "heavens-secret",
+    "name": "Мими",
+    "subtitle": "Демоница",
+    "tone": "rose",
+    "sources": [
+      "heavens",
+      "heavens-party"
+    ],
+    "plot": {
+      "firstRomance": { "season": 1, "episode": 3, "sources": ["heavens-mimi"] },
+      "facts": [
+        {
+          "value": "На вечеринке в заброшенном поезде Вики может обозначить, что чувствует к Мими.",
+          "sources": [
+            "heavens-party"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "У дружбы Мими и Вики может появиться романтическое продолжение.",
+      "behavior": null,
+      "features": "Некоторые ответы закрепляют дружбу и закрывают романтическую ветку.",
+      "tags": [
+        "passionate",
+        "romantic"
+      ],
+      "sources": [
+        "heavens-party"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "andy",
+    "storyId": "heavens-secret",
+    "name": "Энди",
+    "subtitle": "Непризнанный",
+    "tone": "plum",
+    "sources": [
+      "andy"
+    ],
+    "plot": {
+      "appearance": { "season": 1, "episode": 1, "sources": ["heavens"] },
+      "firstRomance": { "season": 1, "episode": 6, "sources": ["andy"] },
+      "interests": { "value": "Увлекается полётами и любит риск.", "sources": ["andy"] }
+    },
+    "romance": {
+      "description": "Энди и Вики находятся в схожем положении среди ангелов и демонов.",
+      "behavior": "Он первым тянется к общению и предлагает поддержку.",
+      "features": "Развитие ветки зависит от того, отвечает ли Вики на его симпатию.",
+      "tags": [
+        "caring",
+        "romantic"
+      ],
+      "sources": [
+        "andy"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": { "value": "24 года по человеческим меркам", "sources": ["andy"] },
+      "height": { "value": 180, "sources": ["andy"] },
+      "birthday": null,
+      "zodiac": { "value": "Рыбы", "sources": ["andy"] },
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "loy",
+    "storyId": "heavens-secret",
+    "name": "Лой (Фыр)",
+    "subtitle": "Фаворит из школы Небес",
+    "tone": "teal",
+    "sources": [
+      "heavens",
+      "loy"
+    ],
+    "plot": {
+      "facts": [
+        {
+          "value": "В начале истории Вики знает его как дракона Фыра.",
+          "sources": [
+            "heavens",
+            "loy"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "Возможность сблизиться с Лоем появляется по мере раскрытия истории Фыра.",
+      "behavior": null,
+      "features": "В ранних сериях выборы о Фыре помогают открыть его сюжет.",
+      "tags": [
+        "slow"
+      ],
+      "sources": [
+        "heavens",
+        "loy"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "malbonte",
+    "storyId": "heavens-secret",
+    "name": "Мальбонте",
+    "subtitle": "Участник конфликта на Небесах",
+    "tone": "plum",
+    "sources": [
+      "malbonte",
+      "heavens-final"
+    ],
+    "romance": {
+      "description": "Ветка развивается на фоне войны и противостояния небесному порядку.",
+      "behavior": null,
+      "features": "Романтическая развилка связана с выбором стороны в финале.",
+      "tags": [
+        "complex"
+      ],
+      "sources": [
+        "heavens-final"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "kazu",
+    "storyId": "legend-of-the-willow",
+    "name": "Кадзу",
+    "subtitle": "Синоби",
+    "tone": "wine",
+    "sources": [
+      "willow",
+      "willow-kazu"
+    ],
+    "plot": {
+      "firstRomance": {
+        "season": 1,
+        "episode": 7,
+        "sources": [
+          "willow-kazu"
+        ]
+      },
+      "facts": [
+        {
+          "value": "Кадзу сопровождает Мэй после её ухода из деревни синоби.",
+          "sources": [
+            "willow-kazu"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "После совместного бегства между Мэй и Кадзу постепенно возникает доверие.",
+      "behavior": "Свою привязанность он показывает поступками, а разговоры о чувствах оставляет для редких моментов наедине.",
+      "features": "Поцелуй на прощание становится одним из ранних поворотных моментов.",
+      "tags": [
+        "loyal",
+        "reliable",
+        "slow"
+      ],
+      "sources": [
+        "willow",
+        "willow-kazu"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "masamune",
+    "storyId": "legend-of-the-willow",
+    "name": "Масамунэ Араи",
+    "subtitle": "Ронин",
+    "tone": "teal",
+    "sources": [
+      "willow",
+      "masamune"
+    ],
+    "plot": {
+      "firstRomance": {
+        "season": 2,
+        "episode": 3,
+        "sources": [
+          "willow",
+          "masamune"
+        ]
+      },
+      "facts": [
+        {
+          "value": "Он ищет существо, убившее его господина.",
+          "sources": [
+            "masamune"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "Мэй и Масамунэ сближаются в дороге, пока он пытается исполнить свой долг.",
+      "behavior": null,
+      "features": "Ветка связывает чувства к Мэй и верность прежнему господину.",
+      "tags": [
+        "loyal",
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "willow",
+        "masamune"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "takao",
+    "storyId": "legend-of-the-willow",
+    "name": "Такао",
+    "subtitle": "Глава клана синоби",
+    "tone": "plum",
+    "sources": [
+      "willow",
+      "willow-separation"
+    ],
+    "plot": {
+      "firstRomance": {
+        "season": 3,
+        "episode": 1,
+        "sources": [
+          "willow-separation"
+        ]
+      },
+      "facts": [
+        {
+          "value": "Такао помогает Мэй осваивать её способности.",
+          "sources": [
+            "willow-separation"
+          ]
+        }
+      ]
+    },
+    "romance": {
+      "description": "Мэй начинает доверять Такао во время занятий магией.",
+      "behavior": null,
+      "features": "На романтическую ветку можно выйти в начале третьего сезона.",
+      "tags": [
+        "slow",
+        "reliable"
+      ],
+      "sources": [
+        "willow",
+        "willow-separation"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "shino-odori",
+    "storyId": "legend-of-the-willow",
+    "name": "Сино-Одори",
+    "subtitle": "Ёкай",
+    "tone": "rose",
+    "sources": [
+      "willow",
+      "willow-kazu"
+    ],
+    "plot": {
+      "appearance": {
+        "season": 1,
+        "episode": 7,
+        "sources": [
+          "willow-kazu"
+        ]
+      },
+      "firstRomance": {
+        "season": 3,
+        "episode": 6,
+        "sources": [
+          "willow"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Знакомство Мэй с ёкаем перерастает в близкую дружбу и может стать романом.",
+      "behavior": null,
+      "features": "Роман открывается в третьем сезоне, после нескольких последовательных решений.",
+      "tags": [
+        "slow",
+        "romantic"
+      ],
+      "sources": [
+        "willow",
+        "willow-sino"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "liam",
+    "storyId": "arcanum",
+    "name": "Лиам",
+    "subtitle": "Брат Жозефины",
+    "tone": "lilac",
+    "sources": [
+      "liam"
+    ],
+    "plot": {
+      "interests": {
+        "value": "Интересуется живописью.",
+        "sources": [
+          "liam"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Привязанность к Селене меняется вместе с мирами, в которых они встречаются.",
+      "behavior": null,
+      "features": "Общие интересы и доверие открывают сцены наедине.",
+      "tags": [
+        "gentle",
+        "complex"
+      ],
+      "sources": [
+        "liam"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "rob",
+    "storyId": "arcanum",
+    "name": "Роберт",
+    "subtitle": "Роб",
+    "tone": "teal",
+    "sources": [
+      "rob"
+    ],
+    "plot": {
+      "traits": {
+        "value": "Наблюдательный и сдержанный.",
+        "sources": [
+          "rob"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Селена и Роб сближаются, пока пытаются понять, что происходит вокруг них.",
+      "behavior": "Он держит дистанцию и постепенно начинает доверять Селене.",
+      "features": null,
+      "tags": [
+        "slow",
+        "complex"
+      ],
+      "sources": [
+        "rob"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "bert",
+    "storyId": "arcanum",
+    "name": "Берт",
+    "subtitle": "Художник",
+    "tone": "wine",
+    "sources": [
+      "bert"
+    ],
+    "plot": {
+      "interests": {
+        "value": "Пишет портреты.",
+        "sources": [
+          "bert"
+        ]
+      }
+    },
+    "romance": {
+      "description": "Селена может сблизиться с художником, которого встречает в Тотспеле.",
+      "behavior": null,
+      "features": "Связь героев получает новое развитие в следующих мирах.",
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "bert",
+        "arcanum-final"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "mary",
+    "storyId": "arcanum",
+    "name": "Мэри",
+    "subtitle": "Фаворитка Селены",
+    "tone": "rose",
+    "sources": [
+      "mary",
+      "arcanum"
+    ],
+    "romance": {
+      "description": "Селена и Мэри могут стать ближе, если выбирают доверять друг другу.",
+      "behavior": null,
+      "features": "Роман продолжается через несколько миров и влияет на финальные воспоминания Селены.",
+      "tags": [
+        "passionate",
+        "complex"
+      ],
+      "sources": [
+        "mary"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  },
+  {
+    "id": "damon",
+    "storyId": "arcanum",
+    "name": "Деймон",
+    "subtitle": "Знакомый Селены из прошлого",
+    "tone": "plum",
+    "sources": [
+      "arcanum",
+      "arcanum-final"
+    ],
+    "romance": {
+      "description": "Герои встречаются вновь, и Селена может вернуться к отношениям, которые остались в прошлом.",
+      "behavior": null,
+      "features": "Ветка развивается в поздних сезонах.",
+      "tags": [
+        "complex"
+      ],
+      "sources": [
+        "arcanum-final"
+      ]
+    },
+    "portrait": null,
+    "profile": {
+      "age": null,
+      "height": null,
+      "birthday": null,
+      "zodiac": null,
+      "origin": null
+    },
+    "popularity": null
+  }
+]

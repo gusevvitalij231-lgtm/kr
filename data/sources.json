@@ -1,0 +1,132 @@
+{
+  "heavens": {
+    "label": "Секрет Небес — путеводитель",
+    "url": "https://club-romance.ru/sekret-nebes/",
+    "type": "fan"
+  },
+  "heavens-final": {
+    "label": "Секрет Небес — прохождение и финал",
+    "url": "https://romance-club.ru/istorii/sekret-nebes",
+    "type": "fan"
+  },
+  "heavens-ball": {
+    "label": "Секрет Небес · 1 сезон, 10 серия",
+    "url": "https://club-romance.ru/sekret-nebes/season-1/episode-10/",
+    "type": "fan"
+  },
+  "heavens-party": {
+    "label": "Секрет Небес · 1 сезон, 6 серия",
+    "url": "https://club-romance.ru/sekret-nebes/season-1/episode-6/",
+    "type": "fan"
+  },
+  "heavens-mimi": {
+    "label": "Секрет Небес · 1 сезон, 3 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes/sezon-1/seriya-3",
+    "type": "fan"
+  },
+  "heavens-mimi-ball": {
+    "label": "Секрет Небес · прохождение 1 сезона",
+    "url": "https://www.playground.ru/romance_club/guide/prohozhdenie_klub_romantiki_sekret_nebes-1612325",
+    "type": "fan"
+  },
+  "loy-route": {
+    "label": "Секрет Небес · 3 сезон, 9 серия",
+    "url": "https://novelschoice.com/ru/klub-romantiki/sekret-nebes/sezon-3/seriya-9",
+    "type": "fan"
+  },
+  "lucifer": {
+    "label": "Секрет Небес — ветка Люцифера",
+    "url": "https://club-romance.ru/sekret-nebes/ljucifer/",
+    "type": "fan"
+  },
+  "dino": {
+    "label": "Секрет Небес — ветка Дино",
+    "url": "https://club-romance.ru/sekret-nebes/dino/",
+    "type": "fan"
+  },
+  "andy": {
+    "label": "Секрет Небес — ветка Энди",
+    "url": "https://club-romance.ru/sekret-nebes/jendi/",
+    "type": "fan"
+  },
+  "malbonte": {
+    "label": "Секрет Небес — ветка Мальбонте",
+    "url": "https://club-romance.ru/sekret-nebes/malbonte/",
+    "type": "fan"
+  },
+  "loy": {
+    "label": "Секрет Небес · 3 сезон, 1 серия",
+    "url": "https://club-romance.ru/sekret-nebes/season-3/episode-1/",
+    "type": "fan"
+  },
+  "willow": {
+    "label": "Легенда Ивы — путеводитель",
+    "url": "https://novelschoice.com/ru/klub-romantiki/legenda-ivy",
+    "type": "fan"
+  },
+  "willow-kazu": {
+    "label": "Легенда Ивы · 1 сезон, 7 серия",
+    "url": "https://romanceclub.wiki/legend-of-the-willow/1-season/7-episode/",
+    "type": "fan"
+  },
+  "willow-separation": {
+    "label": "Легенда Ивы · 3 сезон, 1 серия",
+    "url": "https://club-romance.ru/legenda-ivy/season-3/episode-1/",
+    "type": "fan"
+  },
+  "willow-sino": {
+    "label": "Легенда Ивы · 3 сезон, 8 серия",
+    "url": "https://club-romance.ru/legenda-ivy/season-3/episode-8/",
+    "type": "fan"
+  },
+  "masamune": {
+    "label": "Легенда Ивы — ветка Масамунэ",
+    "url": "https://wotpack.ru/legenda-ivy-kak-postroit-otnoshenija-s-masamunje-klub-romantiki/",
+    "type": "fan"
+  },
+  "arcanum": {
+    "label": "Арканум — путеводитель",
+    "url": "https://www.romance-club.ru/istorii/arkanum",
+    "type": "fan"
+  },
+  "liam": {
+    "label": "Арканум — ветка Лиама",
+    "url": "https://club-romance.ru/arcanum/liam/",
+    "type": "fan"
+  },
+  "rob": {
+    "label": "Арканум — ветка Роба",
+    "url": "https://club-romance.ru/arcanum/robert/",
+    "type": "fan"
+  },
+  "bert": {
+    "label": "Арканум — ветка Берта",
+    "url": "https://club-romance.ru/arcanum/bert/",
+    "type": "fan"
+  },
+  "mary": {
+    "label": "Арканум — ветка Мэри",
+    "url": "https://showgamer.com/ru/mary-klub-romantiki",
+    "type": "fan"
+  },
+  "arcanum-final": {
+    "label": "Арканум · прохождение 3 сезона",
+    "url": "https://club-romance.ru/arcanum/season-3/",
+    "type": "fan"
+  },
+  "arcanum-bert-night": {
+    "label": "Арканум · 3 сезон, 4 серия",
+    "url": "https://club-romance.ru/arcanum/season-3/episode-4/",
+    "type": "fan"
+  },
+  "arcanum-forest": {
+    "label": "Арканум · 3 сезон, 8 серия",
+    "url": "https://club-romance.ru/arcanum/season-3/episode-8/",
+    "type": "fan"
+  },
+  "arcanum-heart": {
+    "label": "Арканум · 3 сезон, 7 серия",
+    "url": "https://club-romance.ru/arcanum/season-3/episode-7/",
+    "type": "fan"
+  }
+}

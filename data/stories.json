@@ -1,0 +1,55 @@
+[
+  {
+    "id": "heavens-secret",
+    "title": "Секрет Небес",
+    "aliases": [
+      "Heaven’s Secret",
+      "СН"
+    ],
+    "genre": "Мистическое фэнтези",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "heavens",
+    "cover": "./assets/images/heavens.jpg",
+    "description": "После гибели Вики попадает в школу ангелов и демонов. Пока она осваивается среди бессмертных, тайна её смерти и раскол на Небесах заставляют выбирать, кому доверять.",
+    "sources": [
+      "heavens",
+      "heavens-final"
+    ]
+  },
+  {
+    "id": "legend-of-the-willow",
+    "title": "Легенда Ивы",
+    "aliases": [
+      "Legend of the Willow",
+      "ЛИ"
+    ],
+    "genre": "Восточное фэнтези",
+    "seasons": 4,
+    "status": "completed",
+    "theme": "willow",
+    "cover": "./assets/images/willow.jpg",
+    "description": "В ночь посвящения юная Мэй узнаёт, что способна обращаться в лису. В поисках прошлого она покидает привычный мир и оказывается среди синоби, ронинов и ёкаев.",
+    "sources": [
+      "willow"
+    ]
+  },
+  {
+    "id": "arcanum",
+    "title": "Арканум",
+    "aliases": [
+      "Arcanum",
+      "АРК"
+    ],
+    "genre": "Готическая мистика",
+    "seasons": 3,
+    "status": "completed",
+    "theme": "arcanum",
+    "cover": "./assets/images/arcanum.jpg",
+    "description": "Проклятие отправляет Селену в таинственный Тотспел. По мере того как вокруг неё меняются миры и роли, карты Таро подсказывают путь к ответам, которые она привыкла избегать.",
+    "sources": [
+      "arcanum",
+      "arcanum-final"
+    ]
+  }
+]
